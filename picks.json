@@ -1,20 +1,20 @@
 {
-  "hoy": [
-    {"n": "Véronique Gens + Les Surprises", "m": "19:30 · Kursaal · 11 / 56 €", "d": "Una de las grandes sopranos francesas de repertorio barroco, con un ensemble de instrumentos de época detrás. Si te queda una entrada de las baratas, es la mejor relación calidad-precio de la noche."},
-    {"n": "Muerta de amor", "m": "19:30 · Teatro Victoria Eugenia · 24 / 29 €", "d": "Danza en el escenario grande de la ciudad, para quien quiera un sábado sin guitarras. El título ya promete drama del bueno."},
-    {"n": "Romería con los txistularis", "m": "18:00 · Plaza de la Constitución · Gratis", "d": "La Banda Municipal de Txistularis monta romería en la Plaza de la Constitución, y no hace falta saber bailar para unirse. Plan gratis, de calle y muy de aquí antes de cenar por la Parte Vieja."},
-    {"n": "Lie Detectors + Garbayo", "m": "20:30 · Dabadaba · 15 / 18 €", "d": "Doble cartel en Dabadaba, la sala que suele acertar con lo que programa. Sala pequeña, sonido cercano y el resto de la noche por Egia."}
-  ],
-  "manana": [
-    {"n": "Este himno llevará la palabra euforia", "m": "Dom 29 · 19:30 · Gazteszena · 10 €", "d": "Danza contemporánea a 10 euros en Gazteszena, en Egia. Un título así pide que salgas con más energía de la que tenías al entrar."},
-    {"n": "Timbuktu en Hondarribia", "m": "Dom 29 · 18:30 · Polborina (Hondarribia) · Gratis (con invitación)", "d": "La película de Abderrahmane Sissako sobre la ocupación yihadista de Tombuctú, una de las grandes del cine africano reciente. Gratis con invitación, así que conviene reservar."},
-    {"n": "Peppermint Sextet Kolektif", "m": "Dom 29 · 12:30 · Bazkun Zahar Elkartea (Oiartzun) · Gratis", "d": "Concierto de domingo al mediodía en una sociedad de Oiartzun, gratis. Música en directo antes de comer, que es la mejor hora para escucharla."},
-    {"n": "Beavers en Altxerri", "m": "Dom 29 · 20:00 · Altxerri Jazz Club · 5 €", "d": "Cierre de finde en el club de jazz de siempre por el precio de una caña. Sin pretensiones: sótano, directo y a casa a una hora decente."}
-  ],
-  "finde": [
-    {"n": "La reina Margot", "m": "Vie 4 · 19:00 · Tabakalera · 4,50 €", "d": "El clásico de Patrice Chéreau con Isabelle Adjani, en pantalla grande dentro del ciclo Klasikoak. Intrigas, sangre y vestuario por 4,50 euros."},
-    {"n": "Maite Larburu + Violeta Veinte", "m": "Sáb 5 · 21:00 · CBA (Irun) · 10,25 €", "d": "Doble cartel en el CBA de Irun por diez euros. Un sábado sin colas de Kursaal y con escapada corta en tren."},
-    {"n": "WE, nosotros y los tiempos", "m": "Sáb 5 · 19:30 · Teatro Victoria Eugenia · 24 / 29 €", "d": "La danza sigue fuerte en el Victoria Eugenia también este finde. Buena excusa para vestirse un poco y cenar después por el Centro."},
-    {"n": "Alvaro Gaviria & Paul San Martin", "m": "Dom 6 · 20:00 · Altxerri Jazz Club · 5 €", "d": "Jazz de domingo en Altxerri, el plan barato que nunca falla. Cinco euros por dos horas de directo para cerrar la semana."}
-  ]
+ "hoy": [
+  {"n": "Timbuktu en Polborina", "m": "18:30 · Polborina (Hondarribia) · Gratis (con invitación)", "d": "El ciclo Papillon recupera la película de Abderrahmane Sissako, un retrato sereno y demoledor de una ciudad bajo el yugo yihadista. Cine grande, gratis y a un paseo de la bahía: el domingo no pide más."},
+  {"n": "Este himno llevará la palabra euforia", "m": "19:30 · Gazteszena · 10 €", "d": "Danza contemporánea en la sala de Egia con un título que ya es una declaración de intenciones. Por diez euros, la forma más barata de cerrar el finde con el cuerpo en movimiento, aunque sea el de otros."},
+  {"n": "Beavers en Altxerri", "m": "20:00 · Altxerri Jazz Club · 5 €", "d": "Domingo de jazz en el sótano de Reina Regente, a cinco euros la entrada. Club pequeño, música en directo y una copa: el plan antilunes perfecto."},
+  {"n": "Alejandro Cartagena: Ground Rules", "m": "17:30 (EU) + ES · Kutxa Fundazioa Artegunea · Gratis (reserva)", "d": "Visita comentada a la exposición del fotógrafo en Tabakalera, primero en euskera y luego en castellano. Gratis con reserva y con alguien que te cuenta lo que no pone en la cartela."}
+ ],
+ "manana": [
+  {"n": "Esnatu ala hil: presentación", "m": "19:00 · Casares-Tomasene · Gratis", "d": "Garikoitz Goikoetxea e Iñaki Iurrebaso presentan su libro en el centro cultural de Altza. Entrada libre y título contundente para un lunes que necesita despertar."},
+  {"n": "Club de lectura: Claus y Lucas", "m": "19:00 · CBA (Irun)", "d": "El club del CBA de Irun se mete con la trilogía de Agota Kristof, una de esas lecturas que se te quedan pegadas durante años. Perfecto para hablar de libros con gente que también los ha sufrido."},
+  {"n": "Despertando la historia de Donostia", "m": "11:00 · Iglesia de San Sebastián Mártir (Antiguo)", "d": "Plan del programa +55 en la iglesia del Antiguo, el templo que da nombre a la ciudad. Historia local de mañana, sin prisas y a pie de barrio."},
+  {"n": "Badiako ikastola txiki kementsu haiek", "m": "19:00 · Casa de Cultura de Pasai Antxo (Pasaia)", "d": "Proyección en Pasai Antxo sobre aquellas pequeñas y tenaces ikastolas de la bahía. Memoria de barrio en pantalla grande, de las que se comentan luego en el bar."}
+ ],
+ "finde": [
+  {"n": "La reina Margot en Tabakalera", "m": "Vie 4 · 19:00 · Tabakalera · 4,50 €", "d": "El ciclo Klasikoak rescata el fresco histórico de Patrice Chéreau con Isabelle Adjani: sangre, intriga y la noche de San Bartolomé. Por 4,50 €, el mejor arranque de finde que vas a encontrar."},
+  {"n": "Ara Malikian en el Kursaal", "m": "Sáb 5 · 19:00 · Kursaal · 38 / 68 €", "d": "El violinista más hiperactivo de la escena se planta en el Kursaal con su energía de siempre. Virtuosismo, humor y melena al viento: espectáculo garantizado."},
+  {"n": "WE, nosotros y los tiempos", "m": "Sáb 5 · 19:30 · Teatro Victoria Eugenia · 24 / 29 €", "d": "Danza en el gran teatro de la ciudad, con una pieza que se pregunta por el 'nosotros'. Un plan de sábado elegante para quien quiera algo distinto al concierto de turno."},
+  {"n": "Alvaro Gaviria & Paul San Martin", "m": "Dom 6 · 20:00 · Altxerri Jazz Club · 5 €", "d": "Dúo de jazz en Altxerri para despedir el finde sin gastar casi nada. Cinco euros, luz baja y música cerca: domingo resuelto."}
+ ]
 }
