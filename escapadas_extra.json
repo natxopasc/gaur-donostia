@@ -22,17 +22,6 @@
   "url": "https://www.jds.fr/bayonne/spectacles/humour/cochons-d-inde-1585207_A"
  },
  {
-  "fecha": "2026-12-06",
-  "fin": "",
-  "hora": "",
-  "titulo": "Danse avec les Stars: la tournée des pros",
-  "tipo": "Danza",
-  "lugar": "Gare du Midi",
-  "ciudad": "Biarritz",
-  "precio": "",
-  "url": "https://unidivers.fr/event/danse-avec-les-stars-la-tournee-des-pros-biarritz-pyrenees-atlantiques-2026-12-06/"
- },
- {
   "fecha": "2026-12-10",
   "fin": "",
   "hora": "20:30",
@@ -55,6 +44,28 @@
   "url": "https://unidivers.fr/event/ensemble-orchestral-de-biarritz-concert-il-etait-une-fois-ennio-morricone-biarritz-pyrenees-atlantiques-2026-12-13/"
  },
  {
+  "fecha": "2026-12-14",
+  "fin": "",
+  "hora": "20:00",
+  "titulo": "Soweto Gospel Choir: «Pou Zot!»",
+  "tipo": "Música",
+  "lugar": "Gare du Midi",
+  "ciudad": "Biarritz",
+  "precio": "",
+  "url": "https://www.jds.fr/bayonne/concerts/entractes-organisations-saison-2026-2027-1585989_A"
+ },
+ {
+  "fecha": "2026-12-15",
+  "fin": "",
+  "hora": "",
+  "titulo": "«El cascanueces»",
+  "tipo": "Danza",
+  "lugar": "Gare du Midi",
+  "ciudad": "Biarritz",
+  "precio": "",
+  "url": "https://www.jds.fr/bayonne/concerts/entractes-organisations-saison-2026-2027-1585989_A"
+ },
+ {
   "fecha": "2026-12-19",
   "fin": "",
   "hora": "20:30",
@@ -64,6 +75,17 @@
   "ciudad": "Biarritz",
   "precio": "39,50 / 65 €",
   "url": "https://www.jds.fr/bayonne/spectacles/theatre/le-bourgeois-gentilhomme-avec-jean-paul-rouve-1585210_A"
+ },
+ {
+  "fecha": "2026-12-26",
+  "fin": "2026-12-28",
+  "hora": "",
+  "titulo": "«El amor brujo» / «Don Quijote»",
+  "tipo": "Danza",
+  "lugar": "Gare du Midi",
+  "ciudad": "Biarritz",
+  "precio": "",
+  "url": "https://www.jds.fr/bayonne/concerts/entractes-organisations-saison-2026-2027-1585989_A"
  },
  {
   "fecha": "2026-12-31",
@@ -86,6 +108,28 @@
   "ciudad": "Biarritz",
   "precio": "39,50 / 65 €",
   "url": "https://www.jds.fr/bayonne/spectacles/spectacle-musical/le-grand-cabaret-du-jour-de-l-an-1585234_A"
+ },
+ {
+  "fecha": "2027-01-02",
+  "fin": "",
+  "hora": "17:00",
+  "titulo": "Concierto de Año Nuevo",
+  "tipo": "Música",
+  "lugar": "Gare du Midi",
+  "ciudad": "Biarritz",
+  "precio": "",
+  "url": "https://www.jds.fr/bayonne/concerts/entractes-organisations-saison-2026-2027-1585989_A"
+ },
+ {
+  "fecha": "2027-01-08",
+  "fin": "",
+  "hora": "20:00",
+  "titulo": "Hubert-Félix Thiefaine",
+  "tipo": "Música",
+  "lugar": "Gare du Midi",
+  "ciudad": "Biarritz",
+  "precio": "",
+  "url": "https://www.jds.fr/bayonne/concerts/entractes-organisations-saison-2026-2027-1585989_A"
  },
  {
   "fecha": "2027-01-16",

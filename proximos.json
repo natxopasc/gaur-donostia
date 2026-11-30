@@ -1,5 +1,5 @@
 {
- "actualizado": "23/11/2026",
+ "actualizado": "30/11/2026",
  "hasta_txt": "el verano de 2027",
  "para_ti": [
   {
@@ -93,28 +93,6 @@
   }
  ],
  "grandes": [
-  {
-   "fecha": "2026-11-28",
-   "fin": "",
-   "titulo": "Hombres G",
-   "lugar": "Navarra Arena",
-   "ciudad": "Pamplona/Iruña",
-   "zona": "Pamplona",
-   "precio": "",
-   "url": "https://www.ticketmaster.es/event/hombres-g-los-mejores-anos-de-nuestra-vida-entradas/1774283189",
-   "d": ""
-  },
-  {
-   "fecha": "2026-11-28",
-   "fin": "",
-   "titulo": "Jorge Drexler",
-   "lugar": "Palacio Euskalduna",
-   "ciudad": "Bilbao",
-   "zona": "Bizkaia",
-   "precio": "41 / 77 €",
-   "url": "https://www.euskalduna.eus/es/detalle/DREXLER26@Janto_KB/PAEU1",
-   "d": ""
-  },
   {
    "fecha": "2026-12-03",
    "fin": "",
@@ -270,17 +248,6 @@
    "d": ""
   },
   {
-   "fecha": "2027-03-13",
-   "fin": "",
-   "titulo": "Elliott Murphy & Band",
-   "lugar": "Kursaal",
-   "ciudad": "Donostia / San Sebastián",
-   "zona": "Gipuzkoa",
-   "precio": "38€",
-   "url": "https://shop.kursaal.eus/selection/event/date?productId=10229944449413%20&lang=es",
-   "d": ""
-  },
-  {
    "fecha": "2027-04-10",
    "fin": "",
    "titulo": "Cano",
@@ -337,17 +304,6 @@
    "d": ""
   },
   {
-   "fecha": "2027-05-02",
-   "fin": "",
-   "titulo": "Eros Ramazzotti",
-   "lugar": "Navarra Arena",
-   "ciudad": "Pamplona/Iruña",
-   "zona": "Pamplona",
-   "precio": "",
-   "url": "https://www.navarrarena.com/en/agenda/2027-05-02/eros-ramazzotti",
-   "d": ""
-  },
-  {
    "fecha": "2027-05-05",
    "fin": "",
    "titulo": "Scorpions",
@@ -382,6 +338,17 @@
    "d": "El británico, premio Mercury, en solitario: solo voz y piano."
   },
   {
+   "fecha": "2027-05-16",
+   "fin": "",
+   "titulo": "Jakub Józef Orliński: «Stabat Mater»",
+   "lugar": "Auditorio Baluarte",
+   "ciudad": "Pamplona/Iruña",
+   "zona": "Pamplona",
+   "precio": "35 €",
+   "url": "https://baluarte.com/es/agenda/evento/jakub-jozef-orlinski-stabat-mater-16-mayo-2027",
+   "d": "El contratenor polaco, una de las grandes figuras de la ópera barroca, en la temporada de Fundación Baluarte."
+  },
+  {
    "fecha": "2027-05-21",
    "fin": "",
    "titulo": "Bilbo'n'Roll: The Interrupters + Reconstruction + Haywire",
@@ -392,6 +359,17 @@
    "url": "https://bizkaiaarena.bilbaoexhibitioncentre.com/eventos/",
    "d": "",
    "tag": "festival"
+  },
+  {
+   "fecha": "2027-05-29",
+   "fin": "",
+   "titulo": "David Bisbal: «Tour Eternos»",
+   "lugar": "Bilbao Arena - Miribilla",
+   "ciudad": "Bilbao",
+   "zona": "Bizkaia",
+   "precio": "",
+   "url": "https://tienda.davidbisbal.com/pages/tour-eternos-espana-2027",
+   "d": "Gira de repaso a su trayectoria."
   },
   {
    "fecha": "2027-06-12",
@@ -448,9 +426,20 @@
    "ciudad": "Bilbao",
    "zona": "Bizkaia",
    "precio": "",
-   "url": "https://www.laganzua.net/noticias/32878-bilbao-bbk-live-2027-the-xx-teddy-swims-pixies-y-the-war-on-drugs-lideran-el-primer-avance-de-su-cartel",
-   "d": "Primer avance: The xx, Teddy Swims, Pixies, The War on Drugs, Alt-J, Bonobo, Jack Johnson…",
+   "url": "https://www.dodmagazine.es/bilbao-bbk-live-2027-nuevas-confirmaciones/",
+   "d": "The xx, Teddy Swims, Pixies, The War on Drugs, alt-J, Lykke Li, Of Monsters and Men, Vetusta Morla, Jack Johnson, Bonobo, Two Door Cinema Club…",
    "tag": "festival"
+  },
+  {
+   "fecha": "2027-07-08",
+   "fin": "",
+   "titulo": "Don Omar",
+   "lugar": "Bizkaia Arena - BEC",
+   "ciudad": "Barakaldo",
+   "zona": "Bizkaia",
+   "precio": "",
+   "url": "https://www.laganzua.net/conciertos/don-omar-bilbao-1017657",
+   "d": "Parada de su gira española del verano de 2027."
   },
   {
    "fecha": "2027-07-21",
