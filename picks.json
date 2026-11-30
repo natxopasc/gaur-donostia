@@ -1,20 +1,20 @@
 {
- "hoy": [
-  {"n": "Timbuktu en Polborina", "m": "18:30 · Polborina (Hondarribia) · Gratis (con invitación)", "d": "El ciclo Papillon recupera la película de Abderrahmane Sissako, un retrato sereno y demoledor de una ciudad bajo el yugo yihadista. Cine grande, gratis y a un paseo de la bahía: el domingo no pide más."},
-  {"n": "Este himno llevará la palabra euforia", "m": "19:30 · Gazteszena · 10 €", "d": "Danza contemporánea en la sala de Egia con un título que ya es una declaración de intenciones. Por diez euros, la forma más barata de cerrar el finde con el cuerpo en movimiento, aunque sea el de otros."},
-  {"n": "Beavers en Altxerri", "m": "20:00 · Altxerri Jazz Club · 5 €", "d": "Domingo de jazz en el sótano de Reina Regente, a cinco euros la entrada. Club pequeño, música en directo y una copa: el plan antilunes perfecto."},
-  {"n": "Alejandro Cartagena: Ground Rules", "m": "17:30 (EU) + ES · Kutxa Fundazioa Artegunea · Gratis (reserva)", "d": "Visita comentada a la exposición del fotógrafo en Tabakalera, primero en euskera y luego en castellano. Gratis con reserva y con alguien que te cuenta lo que no pone en la cartela."}
- ],
- "manana": [
-  {"n": "Esnatu ala hil: presentación", "m": "19:00 · Casares-Tomasene · Gratis", "d": "Garikoitz Goikoetxea e Iñaki Iurrebaso presentan su libro en el centro cultural de Altza. Entrada libre y título contundente para un lunes que necesita despertar."},
-  {"n": "Club de lectura: Claus y Lucas", "m": "19:00 · CBA (Irun)", "d": "El club del CBA de Irun se mete con la trilogía de Agota Kristof, una de esas lecturas que se te quedan pegadas durante años. Perfecto para hablar de libros con gente que también los ha sufrido."},
-  {"n": "Despertando la historia de Donostia", "m": "11:00 · Iglesia de San Sebastián Mártir (Antiguo)", "d": "Plan del programa +55 en la iglesia del Antiguo, el templo que da nombre a la ciudad. Historia local de mañana, sin prisas y a pie de barrio."},
-  {"n": "Badiako ikastola txiki kementsu haiek", "m": "19:00 · Casa de Cultura de Pasai Antxo (Pasaia)", "d": "Proyección en Pasai Antxo sobre aquellas pequeñas y tenaces ikastolas de la bahía. Memoria de barrio en pantalla grande, de las que se comentan luego en el bar."}
- ],
- "finde": [
-  {"n": "La reina Margot en Tabakalera", "m": "Vie 4 · 19:00 · Tabakalera · 4,50 €", "d": "El ciclo Klasikoak rescata el fresco histórico de Patrice Chéreau con Isabelle Adjani: sangre, intriga y la noche de San Bartolomé. Por 4,50 €, el mejor arranque de finde que vas a encontrar."},
-  {"n": "Ara Malikian en el Kursaal", "m": "Sáb 5 · 19:00 · Kursaal · 38 / 68 €", "d": "El violinista más hiperactivo de la escena se planta en el Kursaal con su energía de siempre. Virtuosismo, humor y melena al viento: espectáculo garantizado."},
-  {"n": "WE, nosotros y los tiempos", "m": "Sáb 5 · 19:30 · Teatro Victoria Eugenia · 24 / 29 €", "d": "Danza en el gran teatro de la ciudad, con una pieza que se pregunta por el 'nosotros'. Un plan de sábado elegante para quien quiera algo distinto al concierto de turno."},
-  {"n": "Alvaro Gaviria & Paul San Martin", "m": "Dom 6 · 20:00 · Altxerri Jazz Club · 5 €", "d": "Dúo de jazz en Altxerri para despedir el finde sin gastar casi nada. Cinco euros, luz baja y música cerca: domingo resuelto."}
- ]
+  "hoy": [
+    {"n": "Esnatu ala hil: presentación de libro", "m": "19:00 · Casares-Tomasene · Gratis", "d": "Garikoitz Goikoetxea e Iñaki Iurrebaso presentan su libro en Altza, en euskera y a coste cero. Un lunes con debate y libro nuevo es mejor plan que el sofá."},
+    {"n": "Club de lectura: Claus y Lucas", "m": "19:00 · CBA (Irun)", "d": "La trilogía de Agota Kristof es seca, brutal y difícil de olvidar: perfecta para discutirla en grupo. Si la has leído, ve; si no, saldrás con ganas."},
+    {"n": "Badiako ikastola txiki kementsu haiek", "m": "19:00 · Casa de Cultura de Pasai Antxo", "d": "Cine de aquí, sobre aquellas pequeñas y tenaces ikastolas de la bahía. Sesión de barrio en Antxo, de las que acaban con charla a la salida."},
+    {"n": "KLUBAK: Las niñas del naranjel", "m": "18:30 · Salón de actos KMK (Santa Teresa) · Inscripción", "d": "El club de lectura de Koldo Mitxelena se reúne en el antiguo convento de Santa Teresa, en plena Parte Vieja. Plan tranquilo y con buena conversación; conviene inscribirse."}
+  ],
+  "manana": [
+    {"n": "Txorinho en Altxerri", "m": "20:00 · Altxerri Jazz Club · 5 €", "d": "Cinco euros por directo en el sótano jazzero de la Reina Regente. El martes de Altxerri es de las mejores relaciones calidad-precio de la ciudad."},
+    {"n": "Zimu Wang, acordeón", "m": "19:00 · Salón de Plenos del Ayuntamiento · Gratis", "d": "El ganador del concurso internacional de acordeón Arrasate Hiria toca en el Salón de Plenos, con vistas a la Concha. Gratis y en un sitio donde rara vez se entra."},
+    {"n": "Beatriz Egizabal: Gregoria", "m": "19:00 · CBA (Irun) · Gratis", "d": "Teatro gratis entre semana en el CBA de Irun. Buen plan si te apetece escena pequeña y cercana sin rascarte el bolsillo."},
+    {"n": "Ballet en el cine: El Cascanueces", "m": "18:00 · Cines Niessen (Errenteria) · 16 €", "d": "Tchaikovsky en pantalla grande para abrir diciembre con espíritu navideño. Butaca de cine en vez de platea, y la música sigue siendo la misma."}
+  ],
+  "finde": [
+    {"n": "Klasikoak: La reina Margot", "m": "Vie 4 · 19:00 · Tabakalera · 4,50 €", "d": "La película de Patrice Chéreau con Isabelle Adjani: intriga, sangre y la noche de San Bartolomé en versión excesiva y magnífica. En pantalla grande y por 4,50 €."},
+    {"n": "Ara Malikian", "m": "Sáb 5 · 19:00 · Kursaal · 38 / 68 €", "d": "El violinista más eléctrico del circuito llega al Kursaal con su mezcla de clásica, rock y humor. Espectáculo seguro para quien quiera un sábado a lo grande."},
+    {"n": "WE, nosotros y los tiempos", "m": "Sáb 5 · 19:30 · Teatro Victoria Eugenia · 24 / 29 €", "d": "Danza en el Victoria Eugenia, que siempre es una buena excusa para entrar en uno de los teatros más bonitos de la ciudad. Alternativa elegante a los conciertos del sábado."},
+    {"n": "Visita: Alejandro Cartagena. Ground Rules", "m": "Dom 6 · 17:30 · Kutxa Fundazioa Artegunea · Gratis (reserva)", "d": "Visita comentada a la exposición del fotógrafo en Artegunea, gratis con reserva. Domingo de tarde bien aprovechado, y con alguien que te cuenta lo que estás viendo."}
+  ]
 }
