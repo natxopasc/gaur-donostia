@@ -1,20 +1,20 @@
 {
   "hoy": [
-    {"n": "Klasikoak: «La reina Margot»", "m": "19:00 · Tabakalera · 4,50 €", "d": "El ciclo de clásicos de Tabakalera recupera el fresco histórico de Patrice Chéreau con Isabelle Adjani: intrigas de corte, bodas reales y la matanza de San Bartolomé. Pantalla grande por 4,50 €: el viernes empieza a lo grande."},
-    {"n": "Ara Malikian en Irun", "m": "18:30 / 21:30 · Amaia KZ (Irun) · 40 €", "d": "El violinista libanés de melena imposible convierte cada concierto en un espectáculo de energía, humor y virtuosismo sin red. Doble pase en el Amaia de Irun, en un formato más cercano que el Kursaal de mañana."},
-    {"n": "Lamine Thior: «Más que palabras»", "m": "19:30 · Lugaritz · 18 €", "d": "Teatro en la sala Imanol Larzabal de Lugaritz, uno de esos espacios de barrio donde la escena se ve de cerca. Si te apetece algo que no sea un concierto, esta es la opción de la noche."},
-    {"n": "Coro navideño: Eresargi Abesbatza", "m": "18:00 · Plaza Urumea · Gratis", "d": "Arranca la Navidad donostiarra con el coro Eresargi cantando al aire libre junto al río. Gratis, a la hora del paseo y con el primer frío del año: plan de bufanda y castañas."}
+    {"n": "Ara Malikian en el Kursaal", "m": "19:00 · Kursaal · 38 / 68 €", "d": "El violinista de la melena imposible aterriza en el cubo grande con su mezcla de virtuosismo, humor y energía sin freno. Si ayer no llegaste a Irun, esta es la revancha."},
+    {"n": "Danza: «WE, nosotros y los tiempos»", "m": "19:30 · Victoria Eugenia · 24 / 29 €", "d": "Una pieza que ya desde el título apunta a lo colectivo y al paso del tiempo, en el teatro más bonito de la ciudad. El plan para quien quiera un sábado sin guitarras."},
+    {"n": "Cine: «O todos o ninguno»", "m": "19:00 · Tabakalera · 4,50 €", "d": "Tabakalera rescata a Helena Lumbreras, pionera del documental obrero en el cine español. Cine con memoria y pantalla grande por menos de lo que cuesta un pintxo y un vino."},
+    {"n": "Nico Wayne Toussaint Trio", "m": "20:00 · Altxerri Jazz Club · 5 €", "d": "Blues de armónica en trío en el sótano más jazzero de la Parte Vieja. Cinco euros y cercanía total: difícil encontrar mejor relación calidad-precio un sábado noche."}
   ],
   "manana": [
-    {"n": "Danza: «WE, nosotros y los tiempos»", "m": "19:30 · Victoria Eugenia · 24 / 29 €", "d": "La danza se sube al Victoria Eugenia con una pieza que, ya desde el título, apunta a lo colectivo y al paso del tiempo. El teatro más bonito de la ciudad para un sábado que pide algo distinto."},
-    {"n": "«O todos o ninguno», de Helena Lumbreras", "m": "19:00 · Tabakalera · 4,50 €", "d": "Tabakalera rescata el cine de la documentalista Helena Lumbreras, una mirada poco vista del cine español. Sesión de cinemateca por 4,50 €, para los que buscan algo que no está en ninguna plataforma."},
-    {"n": "Nico Wayne Toussaint Trio", "m": "20:00 · Altxerri Jazz Club · 5 €", "d": "Trío en directo en el Altxerri, el club de jazz de toda la vida en la Parte Vieja. Por 5 € tienes dos horas de música en un sótano con solera: el barato del sábado."},
-    {"n": "Visita guiada: Xabier Morrás en el Kubo", "m": "17:30 · Kubo Kutxa · Gratis (reserva)", "d": "Visita comentada a la exposición de Xabier Morrás en el Kubo, con vistas a la Zurriola de regalo. Gratis con reserva y perfecta para calentar motores antes de la noche."}
+    {"n": "Txistularis en la Constitución", "m": "12:15 · Plaza de la Constitución · Gratis", "d": "La banda municipal de txistularis llena de sonido la plaza de los balcones numerados. Domingo de aperitivo en la Parte Vieja, gratis y muy de aquí."},
+    {"n": "La obra del mes en San Telmo", "m": "12:00 · Museo San Telmo", "d": "Una charla breve alrededor de una sola pieza, esta vez sobre el mercado del arte de lujo en el Renacimiento. Formato corto y perfecto para encadenar con el vermut."},
+    {"n": "Teatro: «El Lazarillo de Tormes»", "m": "19:00 · Itsas Etxea (Hondarribia) · 10 €", "d": "El pícaro más famoso de la literatura española sube a escena en Hondarribia. Un clásico a 10 € y excusa perfecta para una tarde de domingo junto al Bidasoa."},
+    {"n": "Alvaro Gaviria & Paul San Martin", "m": "20:00 · Altxerri Jazz Club · 5 €", "d": "Dúo en el Altxerri para cerrar el puente con jazz a media luz. Cinco euros, aforo pequeño y la sensación de estar en el salón de alguien que toca muy bien."}
   ],
   "finde": [
-    {"n": "Basile Di Manski en Sakana", "m": "Vie 4 · 20:30 · Sakana Gallery · Gratis", "d": "Concierto gratis en Sakana, galería de arte que de vez en cuando se convierte en sala íntima. Música entre cuadros para estrenar el finde sin gastar un euro."},
-    {"n": "Las Bajas Pasiones en Dabadaba", "m": "Sáb 5 · 20:30 · Dabadaba · 12 / 15 €", "d": "Concierto en Dabadaba, la sala de referencia para el directo de formato medio en Egia. Entradas a precio razonable y sábado noche en el barrio con más vida de la ciudad."},
-    {"n": "Banda municipal de txistularis", "m": "Dom 6 · 12:15 · Plaza de la Constitución · Gratis", "d": "La banda municipal de txistularis toca en la plaza de la Constitución, el corazón de la Parte Vieja. Tradición en estado puro, gratis y a la hora perfecta para enlazar con el vermú."},
-    {"n": "«El Lazarillo de Tormes» en Hondarribia", "m": "Dom 6 · 19:00 · Itsas Etxea (Hondarribia) · 10 €", "d": "El clásico de la picaresca española, a escena en el auditorio Itsas Etxea de Hondarribia. Por 10 €, excusa perfecta para escaparse a la costa el domingo por la tarde."}
+    {"n": "Zinetika: «Qualia»", "m": "Vie 11 · 19:00 · Gazteszena · 10 €", "d": "El festival Zinetika, que cruza danza y cine, abre el finde en Egia. Diez euros para ver algo que no sale cada semana en la cartelera."},
+    {"n": "Matinée en Miramón: Camerata Iberia", "m": "Sáb 12 · 11:00 · Miramón · 11 €", "d": "El ciclo matinal de Euskadiko Orkestra en su casa de Miramón, ahora con la Camerata Iberia. Música de cámara por 11 € antes del mediodía: el sábado empieza con clase."},
+    {"n": "Oskarbi: «60 urte kantuan»", "m": "Sáb 12 · 19:30 · Victoria Eugenia · 18 €", "d": "Seis décadas cantando celebradas en el Victoria Eugenia. Un concierto de los que juntan a varias generaciones en el patio de butacas."},
+    {"n": "Macy Gray", "m": "Dom 13 · 19:00 · Victoria Eugenia", "d": "La voz rasgada de «I Try» presenta gira en el Victoria Eugenia. Soul con personalidad en un teatro a la italiana: cierre de finde con mucho estilo."}
   ]
 }
