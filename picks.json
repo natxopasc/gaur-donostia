@@ -1,20 +1,20 @@
 {
   "hoy": [
-    {"n": "Alvaro Gaviria & Paul San Martin", "m": "20:00 · Altxerri Jazz Club · 5 €", "d": "Domingo por la noche, sótano de la Parte Vieja y jazz de cerca por lo que cuesta un pintxo y medio. El mejor cierre de puente sin tener que pensar mucho."},
-    {"n": "El Lazarillo de Tormes", "m": "19:00 · Itsas Etxea (Hondarribia) · 10 €", "d": "El pícaro más famoso de la literatura castellana vuelve a escena con su catálogo de amos tacaños y trucos de supervivencia. Clásico de bolsillo, precio de bolsillo y excusa perfecta para acercarse a Hondarribia."},
-    {"n": "Visita: Alejandro Cartagena", "m": "17:30 · Kutxa Fundazioa Artegunea · Gratis (reserva)", "d": "Visita comentada (primero en euskera, luego en castellano) a 'Ground Rules', del fotógrafo mexicano que lleva años retratando la expansión urbana y sus coches. Gratis, con reserva: tarde de domingo bien aprovechada."},
-    {"n": "Bar Bahar. Entre dos mundos", "m": "18:00 · Polborina (Hondarribia)", "d": "Tres mujeres palestinas compartiendo piso en Tel Aviv, entre fiestas, familia y lo que se espera de ellas. Cine con mordiente para una tarde de domingo."}
-  ],
-  "manana": [
     {"n": "Kandida", "m": "19:00 · Erribera (Astigarraga) · 8 €", "d": "Lunes de puente y teatro a precio de cine en el centro cultural de Astigarraga. Plan corto, cerca y sin excusas."},
     {"n": "Mengers", "m": "20:30 · Dabadaba · 12 / 14 €", "d": "Concierto en lunes en Dabadaba, la sala de Egia que rara vez falla programando. Para quien se niega a que el puente termine en el sofá."},
-    {"n": "Go!azen 13.0", "m": "Consulta horario · Teatro Principal · 10 / 16 €", "d": "El musical de la serie juvenil de EITB llega a la Parte Vieja en plenas vacaciones. Si hay chavales en casa, es el plan que te van a pedir."},
-    {"n": "Sacamantecas", "m": "Consulta pases · Príncipe y Antiguo Berri · 7,10 / 9,20 €", "d": "Terror y crónica negra con acento vasco, a partir de la leyenda del asesino que aterrorizó Álava en el siglo XIX. Buen plan de sala oscura para un lunes festivo de diciembre."}
+    {"n": "Go!azen 13.0", "m": "Consulta horario · Teatro Principal · 10 / 16 €", "d": "El musical de la serie juvenil de EITB se instala en la Parte Vieja en pleno puente. Si hay chavales en casa, es el plan que te van a pedir."},
+    {"n": "Sacamantecas", "m": "Consulta pases · Príncipe y Antiguo Berri · 7,10 / 9,20 €", "d": "El apodo del asesino que aterrorizó Álava en el siglo XIX, ahora en pantalla grande. Sala oscura y escalofrío para una tarde de diciembre."}
+  ],
+  "manana": [
+    {"n": "Iñar Sastre", "m": "20:00 · Altxerri Jazz Club · Gratis", "d": "Festivo, sótano de la Parte Vieja y música en directo sin pasar por taquilla. El mejor precio posible para cerrar el puente."},
+    {"n": "Heavenphetamine", "m": "20:30 · Dabadaba · 12 / 14 €", "d": "Otra noche de directo en Dabadaba, ahora en martes festivo. Para los que quieren estirar el puente hasta el último acorde."},
+    {"n": "Mauricio Antón: arte y paleontología", "m": "Horario del museo · San Telmo · 10 €", "d": "El ilustrador madrileño que mejor ha dibujado tigres de dientes de sable y homínidos, a lo grande en San Telmo. Plan de festivo para niños curiosos y adultos que lo siguen siendo."},
+    {"n": "Chillida - Mendiburu", "m": "Horario de sala · Menchu Gal (Irun) · Gratis", "d": "Dos escultores vascos frente a frente en 'Espejo del tiempo'. Gratis y a un paso del Bidasoa: excusa perfecta para un paseo por Irun."}
   ],
   "finde": [
-    {"n": "Bertsos: Aiartza & Ibarguren", "m": "Vie 11 · 21:00 · El Txoko de Mara", "d": "Bertso saioa de sobremesa con Peru Aiartza y Asier Ibarguren: improvisación en verso, en directo y a dos palmos. Lo más local que vas a ver este finde."},
+    {"n": "Bertsos: Aiartza & Ibarguren", "m": "Vie 11 · 21:00 · El Txoko de Mara", "d": "Bertso saioa con Peru Aiartza y Asier Ibarguren: improvisación en verso, en directo y a dos palmos. Lo más local que vas a ver este finde."},
     {"n": "La Traviata", "m": "Sáb 12 · 19:00 · Kursaal · 25 / 85 €", "d": "Verdi en el Kursaal: Violetta, el brindis y uno de los finales más tristes de la ópera. Si nunca has ido a la ópera, este es el título para empezar."},
-    {"n": "Camionero", "m": "Sáb 12 · 19:00 · Tabakalera · 4,50 €", "d": "Cine de autor en la sala de Tabakalera por menos de cinco euros. La programación de la casa es una apuesta segura para salir de la cartelera de siempre."},
+    {"n": "Duo Signal", "m": "Sáb 12 · 19:30 · San Telmo · 3 €", "d": "Concierto del ciclo Musikagileak en San Telmo por lo que cuesta un café. Música en directo en uno de los museos más bonitos de la ciudad."},
     {"n": "Macy Gray", "m": "Dom 13 · 19:00 · Teatro Victoria Eugenia", "d": "La voz rasgada de 'I Try' en el Victoria Eugenia con su gira 'The Trouble With The Truth'. Soul de los buenos para cerrar el domingo."}
   ]
 }
