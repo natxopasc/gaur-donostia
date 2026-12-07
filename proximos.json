@@ -1,18 +1,7 @@
 {
- "actualizado": "30/11/2026",
+ "actualizado": "07/12/2026",
  "hasta_txt": "el verano de 2027",
  "para_ti": [
-  {
-   "fecha": "2026-12-05",
-   "fin": "",
-   "titulo": "Rebrote",
-   "lugar": "Sala Totem",
-   "ciudad": "Villava/Atarrabia",
-   "zona": "Pamplona",
-   "precio": "27,50 €",
-   "url": "https://www.eventim-light.com/es/a/697a4edb8d43dc32656955ef/e/6a3b932ce914c9cb24e6e0e5",
-   "d": "Nuevo grupo surgido de Uoho, de gira por salas este invierno."
-  },
   {
    "fecha": "2027-02-05",
    "fin": "",
@@ -58,6 +47,28 @@
    "d": "La cantautora Vega abre en Bilbao la gira de su nuevo disco."
   },
   {
+   "fecha": "2027-03-05",
+   "fin": "",
+   "titulo": "Alice Wonder: «Soul0st»",
+   "lugar": "Ermua Antzokia",
+   "ciudad": "Ermua",
+   "zona": "Bizkaia",
+   "precio": "12 €",
+   "url": "http://www.ermua.es/ermuantzokia",
+   "d": "Presenta «Soul0st», su nuevo disco, en un teatro pequeño y a precio de ganga."
+  },
+  {
+   "fecha": "2027-03-06",
+   "fin": "",
+   "titulo": "Albert Pla: «No quiero hablar de mí, pero yo»",
+   "lugar": "Teatro Gayarre",
+   "ciudad": "Pamplona/Iruña",
+   "zona": "Pamplona",
+   "precio": "30 €",
+   "url": "https://teatrogayarre.com/albert-pla-no-quiero-hablar-de-mi-pero-yo/",
+   "d": "Espectáculo escénico con el nombre de su nuevo disco, coproducido por el Festival Grec de Barcelona."
+  },
+  {
    "fecha": "2027-05-08",
    "fin": "",
    "titulo": "Albert Pla",
@@ -94,37 +105,16 @@
  ],
  "grandes": [
   {
-   "fecha": "2026-12-03",
+   "fecha": "2026-12-11",
    "fin": "",
-   "titulo": "Carlos Vives",
-   "lugar": "Navarra Arena",
-   "ciudad": "Pamplona/Iruña",
-   "zona": "Pamplona",
-   "precio": "30 / 80 €",
-   "url": "https://navarrarena.com/es/agenda/2026-12-03/carlos-vives",
-   "d": ""
-  },
-  {
-   "fecha": "2026-12-05",
-   "fin": "",
-   "titulo": "Ara Malikian",
-   "lugar": "Kursaal",
-   "ciudad": "Donostia / San Sebastián",
-   "zona": "Gipuzkoa",
-   "precio": "38 / 68 €",
-   "url": "https://shop.kursaal.eus/selection/event/date?productId=10229765541073&lang=es",
-   "d": ""
-  },
-  {
-   "fecha": "2026-12-05",
-   "fin": "",
-   "titulo": "La Oreja de Van Gogh con Amaia Montero",
-   "lugar": "Bizkaia Arena - BEC",
-   "ciudad": "Barakaldo",
+   "titulo": "Camela",
+   "lugar": "Bilbao Arena - Miribilla",
+   "ciudad": "Bilbao",
    "zona": "Bizkaia",
-   "precio": "50 / 72 €",
-   "url": "https://gira.laorejadevangoghentradas.com/laorejadevangogh/events",
-   "d": ""
+   "precio": "38 / 45 €",
+   "url": "https://www.enterticket.es/eventos/camela-en-bilbao-707986",
+   "d": "Los reyes del tecno-rumba noventero, de gira por pabellones.",
+   "tag": ""
   },
   {
    "fecha": "2026-12-12",
@@ -147,6 +137,18 @@
    "precio": "50 / 72 €",
    "url": "https://tickets.oneboxtds.com/girasergiodalma/select/2641082?viewCode=Contenedor_base",
    "d": ""
+  },
+  {
+   "fecha": "2026-12-13",
+   "fin": "",
+   "titulo": "Macy Gray: «The Trouble With The Truth Tour»",
+   "lugar": "Teatro Victoria Eugenia",
+   "ciudad": "Donostia / San Sebastián",
+   "zona": "Gipuzkoa",
+   "precio": "",
+   "url": "https://www.victoriaeugenia.eus/es/agenda-entradas/3-macy-gray?ide=42276",
+   "d": "La cantante estadounidense presenta su nuevo álbum en el Victoria Eugenia.",
+   "tag": ""
   },
   {
    "fecha": "2026-12-16",
@@ -191,6 +193,18 @@
    "precio": "29 / 39 € (10 de enero AGOTADAS)",
    "url": "https://tickets.oneboxtds.com/pantxoa-eta-peio/events/51105",
    "d": "Anunciados como sus últimos conciertos."
+  },
+  {
+   "fecha": "2027-01-09",
+   "fin": "",
+   "titulo": "Nadine Sierra: gala lírica con la Sinfónica de Navarra",
+   "lugar": "Auditorio Baluarte",
+   "ciudad": "Pamplona/Iruña",
+   "zona": "Pamplona",
+   "precio": "19 / 38 €",
+   "url": "https://baluarte.com/es/agenda/evento/nadine-sierra-gala-lirica-temporada-2627-fb-9-enero-2027",
+   "d": "La soprano estadounidense, habitual del Met, en la temporada de la Fundación Baluarte.",
+   "tag": ""
   },
   {
    "fecha": "2027-01-16",

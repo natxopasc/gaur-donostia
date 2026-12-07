@@ -1,27 +1,5 @@
 [
  {
-  "fecha": "2026-12-03",
-  "fin": "",
-  "hora": "20:30",
-  "titulo": "Arnaud Tsamère: nuevo espectáculo",
-  "tipo": "Teatro",
-  "lugar": "Gare du Midi",
-  "ciudad": "Biarritz",
-  "precio": "34 / 38 €",
-  "url": "https://www.jds.fr/bayonne/spectacles/humour/arnaud-tsamere-nouveau-spectacle-tournee-724461_A"
- },
- {
-  "fecha": "2026-12-05",
-  "fin": "",
-  "hora": "20:30",
-  "titulo": "«Cochons d'Inde» (Sébastien Thiéry)",
-  "tipo": "Teatro",
-  "lugar": "Gare du Midi",
-  "ciudad": "Biarritz",
-  "precio": "39,50 / 65 €",
-  "url": "https://www.jds.fr/bayonne/spectacles/humour/cochons-d-inde-1585207_A"
- },
- {
   "fecha": "2026-12-10",
   "fin": "",
   "hora": "20:30",
@@ -31,6 +9,28 @@
   "ciudad": "Biarritz",
   "precio": "33 / 38 €",
   "url": "https://www.box.fr/download/100/prog%20CE%20BIARRITZ%202627.pdf"
+ },
+ {
+  "fecha": "2026-12-11",
+  "fin": "",
+  "hora": "21:00",
+  "titulo": "«Moscato passe à table»",
+  "tipo": "Teatro",
+  "lugar": "Gare du Midi",
+  "ciudad": "Biarritz",
+  "precio": "",
+  "url": "https://www.jds.fr/bayonne/biarritz/salle-de-concert-spectacle/gare-du-midi-16509_L"
+ },
+ {
+  "fecha": "2026-12-12",
+  "fin": "",
+  "hora": "",
+  "titulo": "Véronique Sanson: «J'ai eu envie de vous revoir» (agotado)",
+  "tipo": "Música",
+  "lugar": "Salle Lauga (Baiona)",
+  "ciudad": "Biarritz",
+  "precio": "",
+  "url": "https://www.guide-du-paysbasque.com/fr/agenda/concerts/bayonne-52/concert-veronique-sanson-j-ai-eu-envie-de-vous-revoir-complet-135472.html"
  },
  {
   "fecha": "2026-12-13",
@@ -64,6 +64,28 @@
   "ciudad": "Biarritz",
   "precio": "",
   "url": "https://www.jds.fr/bayonne/concerts/entractes-organisations-saison-2026-2027-1585989_A"
+ },
+ {
+  "fecha": "2026-12-16",
+  "fin": "",
+  "hora": "20:30",
+  "titulo": "Michel Cymès: «Secret(s) médical»",
+  "tipo": "Teatro",
+  "lugar": "Gare du Midi",
+  "ciudad": "Biarritz",
+  "precio": "",
+  "url": "https://www.jds.fr/bayonne/biarritz/salle-de-concert-spectacle/gare-du-midi-16509_L"
+ },
+ {
+  "fecha": "2026-12-17",
+  "fin": "",
+  "hora": "20:00",
+  "titulo": "Muriel Robin: «Infiniment Robin» (agotado)",
+  "tipo": "Teatro",
+  "lugar": "Gare du Midi",
+  "ciudad": "Biarritz",
+  "precio": "",
+  "url": "https://www.jds.fr/bayonne/biarritz/salle-de-concert-spectacle/gare-du-midi-16509_L"
  },
  {
   "fecha": "2026-12-19",
@@ -130,6 +152,39 @@
   "ciudad": "Biarritz",
   "precio": "",
   "url": "https://www.jds.fr/bayonne/concerts/entractes-organisations-saison-2026-2027-1585989_A"
+ },
+ {
+  "fecha": "2027-01-09",
+  "fin": "",
+  "hora": "",
+  "titulo": "Rodrigue",
+  "tipo": "Teatro",
+  "lugar": "Gare du Midi",
+  "ciudad": "Biarritz",
+  "precio": "",
+  "url": "https://www.jds.fr/bayonne/biarritz/salle-de-concert-spectacle/gare-du-midi-16509_L"
+ },
+ {
+  "fecha": "2027-01-12",
+  "fin": "",
+  "hora": "20:30",
+  "titulo": "Lalou",
+  "tipo": "Teatro",
+  "lugar": "Gare du Midi",
+  "ciudad": "Biarritz",
+  "precio": "",
+  "url": "https://www.jds.fr/bayonne/biarritz/salle-de-concert-spectacle/gare-du-midi-16509_L"
+ },
+ {
+  "fecha": "2027-01-15",
+  "fin": "",
+  "hora": "20:00",
+  "titulo": "«Les parents viennent de Mars, les enfants du McDo… Chez Maman»",
+  "tipo": "Teatro",
+  "lugar": "Gare du Midi",
+  "ciudad": "Biarritz",
+  "precio": "",
+  "url": "https://www.jds.fr/bayonne/biarritz/salle-de-concert-spectacle/gare-du-midi-16509_L"
  },
  {
   "fecha": "2027-01-16",
