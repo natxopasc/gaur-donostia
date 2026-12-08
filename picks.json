@@ -1,20 +1,20 @@
 {
   "hoy": [
-    {"n": "Kandida", "m": "19:00 · Erribera (Astigarraga) · 8 €", "d": "Lunes de puente y teatro a precio de cine en el centro cultural de Astigarraga. Plan corto, cerca y sin excusas."},
-    {"n": "Mengers", "m": "20:30 · Dabadaba · 12 / 14 €", "d": "Concierto en lunes en Dabadaba, la sala de Egia que rara vez falla programando. Para quien se niega a que el puente termine en el sofá."},
-    {"n": "Go!azen 13.0", "m": "Consulta horario · Teatro Principal · 10 / 16 €", "d": "El musical de la serie juvenil de EITB se instala en la Parte Vieja en pleno puente. Si hay chavales en casa, es el plan que te van a pedir."},
-    {"n": "Sacamantecas", "m": "Consulta pases · Príncipe y Antiguo Berri · 7,10 / 9,20 €", "d": "El apodo del asesino que aterrorizó Álava en el siglo XIX, ahora en pantalla grande. Sala oscura y escalofrío para una tarde de diciembre."}
+    {"n": "Iñar Sastre", "m": "20:00 · Altxerri Jazz Club · Gratis", "d": "Festivo, sótano de la Parte Vieja y música en directo sin pasar por taquilla. El mejor precio posible para cerrar el puente."},
+    {"n": "Heavenphetamine", "m": "20:30 · Dabadaba · 12 / 14 €", "d": "Noche de directo en Dabadaba, la sala de Egia que rara vez falla, en pleno martes festivo. Para los que quieren estirar el puente hasta el último acorde."},
+    {"n": "Go!azen 13.0", "m": "Consulta horario · Teatro Principal · 10 / 16 €", "d": "Último día del musical de la serie juvenil de EITB en la Parte Vieja. Si hay chavales en casa, es ahora o nunca."},
+    {"n": "Mauricio Antón: arte y paleontología", "m": "Consulta horario de festivo · San Telmo · 10 €", "d": "Fauna prehistórica reconstruida a pincel en uno de los museos más bonitos de la ciudad. Plan de tarde de lluvia que no aburre ni a los mayores ni a los pequeños."}
   ],
   "manana": [
-    {"n": "Iñar Sastre", "m": "20:00 · Altxerri Jazz Club · Gratis", "d": "Festivo, sótano de la Parte Vieja y música en directo sin pasar por taquilla. El mejor precio posible para cerrar el puente."},
-    {"n": "Heavenphetamine", "m": "20:30 · Dabadaba · 12 / 14 €", "d": "Otra noche de directo en Dabadaba, ahora en martes festivo. Para los que quieren estirar el puente hasta el último acorde."},
-    {"n": "Mauricio Antón: arte y paleontología", "m": "Horario del museo · San Telmo · 10 €", "d": "El ilustrador madrileño que mejor ha dibujado tigres de dientes de sable y homínidos, a lo grande en San Telmo. Plan de festivo para niños curiosos y adultos que lo siguen siendo."},
-    {"n": "Chillida - Mendiburu", "m": "Horario de sala · Menchu Gal (Irun) · Gratis", "d": "Dos escultores vascos frente a frente en 'Espejo del tiempo'. Gratis y a un paso del Bidasoa: excusa perfecta para un paseo por Irun."}
+    {"n": "Nosferatu: Fedora", "m": "19:00 · Tabakalera · 4,50 €", "d": "El ciclo Nosferatu sigue con Billy Wilder y una de sus películas tardías sobre una diva de Hollywood. Cine de autor en pantalla grande por menos de lo que cuesta un pintxo y caña."},
+    {"n": "Jam Session con Musikene", "m": "20:00 - 22:00 · Altxerri Jazz Club · Gratis", "d": "Los estudiantes del conservatorio superior se suben al escenario del Altxerri a improvisar. Gratis, imprevisible y con el mejor ambiente de miércoles."},
+    {"n": "Mi gran obra", "m": "18:00 + 20:00 · Kutxa Fundazioa Kluba · 10 / 12 €", "d": "Teatro a precio razonable en el Kluba de Tabakalera, con dos pases para encajarlo antes o después de cenar. Plan de entre semana que se sale de la rutina."},
+    {"n": "Conversatorio: Sacamantecas", "m": "17:00 · Casares-Tomasene · Gratis", "d": "Charla de cine sobre la película del momento, la del asesino que aterrorizó Álava en el XIX. Entrada libre en Altza para verla con otros ojos."}
   ],
   "finde": [
-    {"n": "Bertsos: Aiartza & Ibarguren", "m": "Vie 11 · 21:00 · El Txoko de Mara", "d": "Bertso saioa con Peru Aiartza y Asier Ibarguren: improvisación en verso, en directo y a dos palmos. Lo más local que vas a ver este finde."},
-    {"n": "La Traviata", "m": "Sáb 12 · 19:00 · Kursaal · 25 / 85 €", "d": "Verdi en el Kursaal: Violetta, el brindis y uno de los finales más tristes de la ópera. Si nunca has ido a la ópera, este es el título para empezar."},
-    {"n": "Duo Signal", "m": "Sáb 12 · 19:30 · San Telmo · 3 €", "d": "Concierto del ciclo Musikagileak en San Telmo por lo que cuesta un café. Música en directo en uno de los museos más bonitos de la ciudad."},
-    {"n": "Macy Gray", "m": "Dom 13 · 19:00 · Teatro Victoria Eugenia", "d": "La voz rasgada de 'I Try' en el Victoria Eugenia con su gira 'The Trouble With The Truth'. Soul de los buenos para cerrar el domingo."}
+    {"n": "Bertsos: Aiartza & Ibarguren", "m": "Vie 11 · 21:00 · El Txoko de Mara", "d": "Bertso saioa en una taberna: improvisación en euskera a pie de barra. Así se arranca un viernes con sabor local."},
+    {"n": "La Traviata", "m": "Sáb 12 · 19:00 · Kursaal · 25 / 85 €", "d": "La ópera más popular de Verdi en el cubo de Moneo. Amor, champán y tragedia para la gran noche del sábado."},
+    {"n": "Duo Signal", "m": "Sáb 12 · 19:30 · San Telmo · 3 €", "d": "Concierto del ciclo Musikagileak en el claustro de San Telmo por solo 3 euros. El plan barato con más encanto del fin de semana."},
+    {"n": "Macy Gray", "m": "Dom 13 · 19:00 · Teatro Victoria Eugenia", "d": "La voz rasposa de \"I Try\" aterriza en el Victoria Eugenia con su gira \"The Trouble With The Truth\". Soul de domingo en el teatro más elegante de la ciudad."}
   ]
 }
