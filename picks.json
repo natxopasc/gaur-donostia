@@ -1,20 +1,20 @@
 {
-  "hoy": [
-    {"n": "Iñar Sastre", "m": "20:00 · Altxerri Jazz Club · Gratis", "d": "Festivo, sótano de la Parte Vieja y música en directo sin pasar por taquilla. El mejor precio posible para cerrar el puente."},
-    {"n": "Heavenphetamine", "m": "20:30 · Dabadaba · 12 / 14 €", "d": "Noche de directo en Dabadaba, la sala de Egia que rara vez falla, en pleno martes festivo. Para los que quieren estirar el puente hasta el último acorde."},
-    {"n": "Go!azen 13.0", "m": "Consulta horario · Teatro Principal · 10 / 16 €", "d": "Último día del musical de la serie juvenil de EITB en la Parte Vieja. Si hay chavales en casa, es ahora o nunca."},
-    {"n": "Mauricio Antón: arte y paleontología", "m": "Consulta horario de festivo · San Telmo · 10 €", "d": "Fauna prehistórica reconstruida a pincel en uno de los museos más bonitos de la ciudad. Plan de tarde de lluvia que no aburre ni a los mayores ni a los pequeños."}
-  ],
-  "manana": [
-    {"n": "Nosferatu: Fedora", "m": "19:00 · Tabakalera · 4,50 €", "d": "El ciclo Nosferatu sigue con Billy Wilder y una de sus películas tardías sobre una diva de Hollywood. Cine de autor en pantalla grande por menos de lo que cuesta un pintxo y caña."},
-    {"n": "Jam Session con Musikene", "m": "20:00 - 22:00 · Altxerri Jazz Club · Gratis", "d": "Los estudiantes del conservatorio superior se suben al escenario del Altxerri a improvisar. Gratis, imprevisible y con el mejor ambiente de miércoles."},
-    {"n": "Mi gran obra", "m": "18:00 + 20:00 · Kutxa Fundazioa Kluba · 10 / 12 €", "d": "Teatro a precio razonable en el Kluba de Tabakalera, con dos pases para encajarlo antes o después de cenar. Plan de entre semana que se sale de la rutina."},
-    {"n": "Conversatorio: Sacamantecas", "m": "17:00 · Casares-Tomasene · Gratis", "d": "Charla de cine sobre la película del momento, la del asesino que aterrorizó Álava en el XIX. Entrada libre en Altza para verla con otros ojos."}
-  ],
-  "finde": [
-    {"n": "Bertsos: Aiartza & Ibarguren", "m": "Vie 11 · 21:00 · El Txoko de Mara", "d": "Bertso saioa en una taberna: improvisación en euskera a pie de barra. Así se arranca un viernes con sabor local."},
-    {"n": "La Traviata", "m": "Sáb 12 · 19:00 · Kursaal · 25 / 85 €", "d": "La ópera más popular de Verdi en el cubo de Moneo. Amor, champán y tragedia para la gran noche del sábado."},
-    {"n": "Duo Signal", "m": "Sáb 12 · 19:30 · San Telmo · 3 €", "d": "Concierto del ciclo Musikagileak en el claustro de San Telmo por solo 3 euros. El plan barato con más encanto del fin de semana."},
-    {"n": "Macy Gray", "m": "Dom 13 · 19:00 · Teatro Victoria Eugenia", "d": "La voz rasposa de \"I Try\" aterriza en el Victoria Eugenia con su gira \"The Trouble With The Truth\". Soul de domingo en el teatro más elegante de la ciudad."}
-  ]
+ "hoy": [
+  {"n": "Fedora", "m": "19:00 · Tabakalera · 4,50 €", "d": "El ciclo Nosferatu rescata el penúltimo Billy Wilder, un melodrama crepuscular sobre una estrella de Hollywood que se niega a envejecer. Cine de autor en pantalla grande por menos de lo que cuesta un pintxo y caña."},
+  {"n": "Jam Session con Musikene", "m": "20:00 · Altxerri Jazz Club · Gratis", "d": "Los alumnos del conservatorio superior toman el escenario del Altxerri y nunca sabes qué va a salir. Entrada libre, buen jazz en directo y la cantera vasca en plena forma: el plan redondo de miércoles."},
+  {"n": "Visita dialogada: KOOPERATIBA", "m": "18:30 · Tabakalera · Gratis (inscripción)", "d": "Recorrido conversado por la exposición, en castellano, para mirar con calma y preguntar sin pudor. Gratis con inscripción y perfecto para enlazar después con la película de las 19:00."},
+  {"n": "Conversatorio: Sacamantecas", "m": "17:00 · Casares-Tomasene · Gratis", "d": "Charla de cine en torno a «Sacamantecas», para quienes prefieren debatir una película a solo verla. Plan de barrio, gratuito y tempranero en Altza."}
+ ],
+ "manana": [
+  {"n": "Løse", "m": "20:30 · Dabadaba · 15 / 18 €", "d": "Diego Vasallo, cofundador de Duncan Dhu, estrena nueva banda y la presenta en la sala más inquieta de Egia. Ocasión de pillarla en sitio pequeño antes de que crezca."},
+  {"n": "David Espinosa: Mi gran obra", "m": "18:00 y 20:00 · Kutxa Fundazioa Kluba · 10 / 12 €", "d": "El ciclo OFNI de objetos teatrales no identificados trae una pieza que se sale de lo convencional. Dos pases y precio contenido para un jueves con algo distinto."},
+  {"n": "Crossover: Diego San José y Borja Cobeaga", "m": "19:00 · CBA (Irun) · Gratis con invitación", "d": "Los guionistas de «Ocho apellidos vascos» charlan sobre su oficio en Irun. Humor, cocina de guion y entrada gratuita: merece la escapada."},
+  {"n": "Euskadiko Orkestra: ENIGMA", "m": "19:30 · Kursaal · 10 / 41 €", "d": "La orquesta de casa vuelve al Kursaal con su temporada de abono. Con entradas desde 10 €, es la forma más asequible de sentarse frente a una sinfónica grande."}
+ ],
+ "finde": [
+  {"n": "Zinetika: Qualia", "m": "Vie 11 · 19:00 · Gazteszena · 10 €", "d": "El festival Zinetika cruza danza y lenguaje audiovisual en Egia. Diez euros para arrancar el finde con algo que no verás en el circuito comercial."},
+  {"n": "Duo Signal", "m": "Sáb 12 · 19:30 · San Telmo Museoa · 3 €", "d": "Dentro de Musikagileak, música en directo en el claustro de San Telmo por el precio de un café. Barato, céntrico y con un marco difícil de superar."},
+  {"n": "Pedro Pastor", "m": "Sáb 12 · 20:00 · Doka Kafe Antzokia · 20 / 25 €", "d": "El cantautor madrileño, hijo de Luis Pastor, trae su canción de autor mestiza a la sala más cercana de la ciudad. Formato café-teatro, letras con colmillo y poca distancia con el escenario."},
+  {"n": "Macy Gray", "m": "Dom 13 · 19:00 · Teatro Victoria Eugenia · consultar precio", "d": "La voz rasgada de «I Try» desembarca en el Victoria Eugenia con su gira «The Trouble With The Truth». Soul de primera división en un teatro a la italiana para cerrar el domingo."}
+ ]
 }
