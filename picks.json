@@ -1,20 +1,20 @@
 {
- "hoy": [
-  {"n": "Fedora", "m": "19:00 · Tabakalera · 4,50 €", "d": "El ciclo Nosferatu rescata el penúltimo Billy Wilder, un melodrama crepuscular sobre una estrella de Hollywood que se niega a envejecer. Cine de autor en pantalla grande por menos de lo que cuesta un pintxo y caña."},
-  {"n": "Jam Session con Musikene", "m": "20:00 · Altxerri Jazz Club · Gratis", "d": "Los alumnos del conservatorio superior toman el escenario del Altxerri y nunca sabes qué va a salir. Entrada libre, buen jazz en directo y la cantera vasca en plena forma: el plan redondo de miércoles."},
-  {"n": "Visita dialogada: KOOPERATIBA", "m": "18:30 · Tabakalera · Gratis (inscripción)", "d": "Recorrido conversado por la exposición, en castellano, para mirar con calma y preguntar sin pudor. Gratis con inscripción y perfecto para enlazar después con la película de las 19:00."},
-  {"n": "Conversatorio: Sacamantecas", "m": "17:00 · Casares-Tomasene · Gratis", "d": "Charla de cine en torno a «Sacamantecas», para quienes prefieren debatir una película a solo verla. Plan de barrio, gratuito y tempranero en Altza."}
- ],
- "manana": [
-  {"n": "Løse", "m": "20:30 · Dabadaba · 15 / 18 €", "d": "Diego Vasallo, cofundador de Duncan Dhu, estrena nueva banda y la presenta en la sala más inquieta de Egia. Ocasión de pillarla en sitio pequeño antes de que crezca."},
-  {"n": "David Espinosa: Mi gran obra", "m": "18:00 y 20:00 · Kutxa Fundazioa Kluba · 10 / 12 €", "d": "El ciclo OFNI de objetos teatrales no identificados trae una pieza que se sale de lo convencional. Dos pases y precio contenido para un jueves con algo distinto."},
-  {"n": "Crossover: Diego San José y Borja Cobeaga", "m": "19:00 · CBA (Irun) · Gratis con invitación", "d": "Los guionistas de «Ocho apellidos vascos» charlan sobre su oficio en Irun. Humor, cocina de guion y entrada gratuita: merece la escapada."},
-  {"n": "Euskadiko Orkestra: ENIGMA", "m": "19:30 · Kursaal · 10 / 41 €", "d": "La orquesta de casa vuelve al Kursaal con su temporada de abono. Con entradas desde 10 €, es la forma más asequible de sentarse frente a una sinfónica grande."}
- ],
- "finde": [
-  {"n": "Zinetika: Qualia", "m": "Vie 11 · 19:00 · Gazteszena · 10 €", "d": "El festival Zinetika cruza danza y lenguaje audiovisual en Egia. Diez euros para arrancar el finde con algo que no verás en el circuito comercial."},
-  {"n": "Duo Signal", "m": "Sáb 12 · 19:30 · San Telmo Museoa · 3 €", "d": "Dentro de Musikagileak, música en directo en el claustro de San Telmo por el precio de un café. Barato, céntrico y con un marco difícil de superar."},
-  {"n": "Pedro Pastor", "m": "Sáb 12 · 20:00 · Doka Kafe Antzokia · 20 / 25 €", "d": "El cantautor madrileño, hijo de Luis Pastor, trae su canción de autor mestiza a la sala más cercana de la ciudad. Formato café-teatro, letras con colmillo y poca distancia con el escenario."},
-  {"n": "Macy Gray", "m": "Dom 13 · 19:00 · Teatro Victoria Eugenia · consultar precio", "d": "La voz rasgada de «I Try» desembarca en el Victoria Eugenia con su gira «The Trouble With The Truth». Soul de primera división en un teatro a la italiana para cerrar el domingo."}
- ]
+  "hoy": [
+    {"n": "Løse", "m": "20:30 · Dabadaba · 15/18 €", "d": "Diego Vasallo, la otra mitad de Duncan Dhu, estrena banda y la presenta en casa. Sala pequeña, proyecto nuevo: de esas noches que luego presumes de haber estado."},
+    {"n": "Euskadiko Orkestra: «Enigma»", "m": "19:30 · Kursaal · 10–41 €", "d": "La orquesta de casa en el auditorio grande, con entradas desde 10 €, que para sinfónica en el Kursaal es casi regalado. Plan seguro para un jueves con ganas de algo serio."},
+    {"n": "«Hamalau gau», Oskar Alegria", "m": "19:00 · Tabakalera · 4,50 €", "d": "Cine de autor del navarro de «Emak Bakia baita», que hace documentales como quien escribe poemas. A 4,50 € en Tabakalera no hay excusa."},
+    {"n": "Crossover: San José y Cobeaga", "m": "19:00 · CBA, Irun · Gratis (con invitación)", "d": "Los guionistas de «Ocho apellidos vascos» y «Fe de etarras» charlando juntos: humor vasco de primera mano. Gratis, pero hay que pillar invitación."}
+  ],
+  "manana": [
+    {"n": "Zinetika: «Qualia»", "m": "19:00 · Gazteszena · 10 €", "d": "El festival de danza y cine de Egia trae una pieza para abrir el viernes con el cuerpo despierto. Diez euros por algo que no verás en la tele."},
+    {"n": "Bertso saioa en el Txoko de Mara", "m": "21:00 · El Txoko de Mara · –", "d": "Peru Aiartza y Asier Ibarguren improvisando en un bar: el bertsolarismo en su hábitat natural, con caña en mano. Tradición viva y nada de museo."},
+    {"n": "Niña Pastori", "m": "21:00 · Kursaal · 56–68 €", "d": "La cantaora de San Fernando, una de las voces del flamenco pop de las últimas décadas, en el Kursaal. Caro, sí, pero es noche grande."},
+    {"n": "Klasikoak: «Voldtekt»", "m": "19:00 · Tabakalera · 4,50 €", "d": "El ciclo de clásicos de Tabakalera rescata esta película noruega de título duro. Cine con poso por menos que un pintxo y caña."}
+  ],
+  "finde": [
+    {"n": "Rejected + Derradeiro Nivel + Cuelgue", "m": "Vie 11 · 20:30 · Añorgako Gaztetxea · 5 €", "d": "Triple cartel en el gaztetxe de Añorga por cinco euros: ruido, sudor y escena local. El plan anti-Kursaal del viernes."},
+    {"n": "Oskarbi: 60 urte kantuan", "m": "Sáb 12 · 19:30 · Victoria Eugenia · 18 €", "d": "Sesenta años cantando: Oskarbi celebra en el Victoria Eugenia una trayectoria que va de la mano de la canción vasca. Para ir con tus padres o para descubrir de dónde viene todo."},
+    {"n": "«Mamuka»", "m": "Dom 13 · 17:30 · Lugaritz · 5 €", "d": "Danza a media tarde de domingo en la sala Imanol Larzabal, por el precio de un café con pintxo. Buen antídoto para el bajón del domingo."},
+    {"n": "Macy Gray", "m": "Dom 13 · 19:00 · Victoria Eugenia · –", "d": "La voz rasgada de «I Try» en un teatro a la italiana: soul con garra en la distancia corta. Cierre de finde con clase."}
+  ]
 }
