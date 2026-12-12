@@ -1,20 +1,20 @@
 {
-  "hoy": [
-    {"n": "Niña Pastori en el Kursaal", "m": "21:00 · Kursaal · 56 / 68 €", "d": "La voz de San Fernando, la de los dos mundos del flamenco y el pop, en el auditorio grande para arrancar el finde por todo lo alto. Caro, sí, pero es de las que llenan la sala de duende sin pedir permiso."},
-    {"n": "Vídeo-fórum: «César et Rosalie»", "m": "18:30 · CC Okendo · Gratis", "d": "Claude Sautet, Romy Schneider e Yves Montand en un triángulo amoroso de manual del cine francés de los setenta. Gratis y con charla después: el plan perfecto para practicar el francés sin pasar por la academia."},
-    {"n": "Bertso saioa en el Txoko de Mara", "m": "21:00 · El Txoko de Mara · –", "d": "Peru Aiartza y Asier Ibarguren improvisando en un bar: el bertsolarismo en su hábitat natural, a un metro y con caña en mano. Nada de museo: tradición en directo."},
-    {"n": "Zinetika: «Qualia»", "m": "19:00 · Gazteszena · 10 €", "d": "El festival de danza y cine de Egia trae una pieza para entrar en el viernes con el cuerpo despierto. Diez euros por algo que no vas a ver en la tele."}
-  ],
-  "manana": [
-    {"n": "«La Traviata» en el Kursaal", "m": "19:00 · Kursaal · 25 / 85 €", "d": "Verdi en versión greatest hits: el brindis, la tos y el drama de Violetta, todo en una noche. Desde 25 € es una puerta de entrada decente a la ópera para quien nunca se ha atrevido."},
-    {"n": "Oskarbi: «60 urte kantuan»", "m": "19:30 · Victoria Eugenia · 18 €", "d": "Sesenta años cantando dan para una fiesta: el grupo celebra aniversario en el teatro más bonito de la ciudad. Plan de cancionero vasco para ir con la ama o con la cuadrilla entera."},
-    {"n": "Duo Signal en San Telmo", "m": "19:30 · San Telmo Museoa · 3 €", "d": "Ciclo Musikagileak, de música de creación, en San Telmo y por el precio de un café. Si te va descubrir sonidos nuevos, no hay apuesta más barata en toda la ciudad."},
-    {"n": "Visita guiada con Xabier Morrás", "m": "18:30 · Kubo Kutxa · Gratis (reserva)", "d": "El propio artista enseña su exposición en el Kubo, con el Kursaal y el mar de fondo. Gratis con reserva: escuchar a quien lo ha hecho vale más que cualquier cartela."}
-  ],
-  "finde": [
-    {"n": "Klasikoak: «Voldtekt (Violación)»", "m": "Vie 11 · 19:00 · Tabakalera · 4,50 €", "d": "El ciclo de clásicos de Tabakalera rescata un título nórdico duro, de los que no se ven en ninguna plataforma. Cine en pantalla grande a 4,50 €: precio de risa para un viernes."},
-    {"n": "Concurso de Cante Flamenco", "m": "Sáb 12 · 18:00 · Teatro Principal · 12 €", "d": "Voces que se la juegan en directo en el teatro de la Parte Vieja, con jurado y nervios incluidos. Doce euros por ver flamenco con algo en juego, que siempre tiene más pellizco."},
-    {"n": "Txistularis en la Constitución", "m": "Dom 13 · 12:15 · Plaza de la Constitución · Gratis", "d": "La banda municipal de txistularis en la plaza de los balcones numerados: domingo donostiarra de libro. Gratis, y luego de pintxos, que el vermut no se toma solo."},
-    {"n": "Macy Gray en el Victoria Eugenia", "m": "Dom 13 · 19:00 · Teatro Victoria Eugenia · –", "d": "La de «I Try» y esa voz rasgada inconfundible, de gira con «The Trouble With The Truth Tour». Soul con estrella en un teatro de butaca: cierre de finde con clase."}
-  ]
+ "hoy": [
+  {"n": "La Traviata", "m": "19:00 · Kursaal · 25 / 85 €", "d": "Verdi en versión gran formato frente al Cantábrico: amor, champán y tuberculosis, el melodrama definitivo. Si nunca has ido a la ópera, este es el título con el que no hay pérdida."},
+  {"n": "Xabier Morrás, visita guiada", "m": "18:30 · Kutxa Fundazioa Kubo · Gratis (reserva)", "d": "El propio artista enseña su exposición en el Kubo, junto al Kursaal. Plan gratis, de los que se disfrutan mejor con alguien que te cuente el porqué de cada pieza: reserva antes."},
+  {"n": "Duo Signal", "m": "19:30 · San Telmo Museoa · 3 €", "d": "Dentro de Musikagileak, el ciclo de creación musical actual de San Telmo. Por 3 € y en un claustro con historia, la apuesta curiosa del sábado."},
+  {"n": "Zombie Jaialdia: Tierra Santa", "m": "20:00 · Larratxo · 25 / 30 €", "d": "Los riojanos Tierra Santa, clásicos del heavy épico en castellano, encabezan con Hijos de Overón y Lordwitch. Cuernos arriba en Larratxo para cerrar el día con volumen."}
+ ],
+ "manana": [
+  {"n": "Txistularis en la Consti", "m": "12:15 · Plaza de la Constitución · Gratis", "d": "La banda municipal de txistularis llena de sonido la plaza más fotogénica de la Parte Vieja. Vermut domingo con banda sonora local y sin pagar un euro."},
+  {"n": "Alejandro Cartagena: Ground Rules", "m": "17:30 (EU) + ES · Kutxa Fundazioa Artegunea · Gratis (reserva)", "d": "Visita comentada a la expo del fotógrafo Alejandro Cartagena en Tabakalera. Gratis y con explicación incluida: buena forma de pasar la tarde de domingo bajo techo."},
+  {"n": "Mamuka", "m": "17:30 · Sala Imanol Larzabal (Lugaritz) · 5 €", "d": "Danza en Lugaritz, la sala de barrio que suele traer propuestas escénicas a precio de risa. Por 5 € es el riesgo más barato del fin de semana."},
+  {"n": "Macy Gray", "m": "19:00 · Teatro Victoria Eugenia · consultar precio", "d": "La voz rasgada de \"I Try\" aterriza en el Victoria Eugenia con su gira \"The Trouble With The Truth\". Soul con carácter en un teatro de terciopelo: domingo con clase."}
+ ],
+ "finde": [
+  {"n": "Le Trio Joubran: 20 Springs", "m": "Vie 18 · 19:30 · Teatro Victoria Eugenia · 25 €", "d": "Tres hermanos palestinos y tres ouds celebrando dos décadas juntos. Música hipnótica y emocionante para abrir el finde con algo distinto."},
+  {"n": "Hong Sang-soo en Tabakalera", "m": "Sáb 19 · 19:00 · Tabakalera · 4,50 €", "d": "\"El día que ella volvió\", lo nuevo del coreano de las conversaciones con soju y zooms imposibles. Cine de autor a precio de café: plan perfecto antes de cenar."},
+  {"n": "Goiz Eguzki Abesbatza", "m": "Dom 20 · 12:30 · Urumea plaza · Gratis", "d": "Coro navideño al aire libre dentro de la programación de Navidad de la ciudad. Gratis y de paso: villancicos con el Urumea de fondo."},
+  {"n": "Miguel Noguera: Ultrashow", "m": "Dom 20 · 19:00 · Sala Imanol Larzabal (Lugaritz) · 16 €", "d": "Noguera y su Ultrashow: ideas absurdas lanzadas a bocajarro, humor que no se parece a ningún otro. Para acabar el finde riéndote sin saber muy bien de qué."}
+ ]
 }
