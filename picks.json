@@ -1,20 +1,20 @@
 {
  "hoy": [
-  {"n": "Macy Gray", "m": "19:00 · Teatro Victoria Eugenia · precio en taquilla", "d": "La voz rasposa de \"I Try\" llega al Victoria Eugenia con su gira \"The Trouble With The Truth\". Soul con carácter en el teatro más bonito de la ciudad: domingo resuelto."},
-  {"n": "Mamuka (danza)", "m": "17:30 · Sala Imanol Larzabal (Lugaritz) · 5 €", "d": "Danza en Lugaritz por cinco euros, a una hora que no te arruina el domingo. Plan pequeño, sala cercana y cero excusas."},
-  {"n": "Txistularis en la Consti", "m": "12:15 · Plaza de la Constitución · Gratis", "d": "La banda municipal de txistularis toca en la plaza de los balcones numerados. Vermú, txistu y Parte Vieja: el domingo donostiarra de manual, y gratis."},
-  {"n": "Gori Gori + Beta Vulgaris", "m": "20:30 · Dabadaba · 12 / 14 €", "d": "Doble cartel en Dabadaba para cerrar el finde con directo de sala y aforo cercano. Si te va descubrir bandas antes que nadie, este es tu sitio."}
+  {"n": "Tertulia: Han Kang, \"Barazkijalea\"", "m": "17:00 · Centro Cultural Lugaritz · Gratis", "d": "Tertulia sobre \"La vegetariana\" de la Nobel surcoreana, en euskera. Una novela incómoda que pide justo esto: discutirla en grupo un lunes de diciembre."},
+  {"n": "Mariasun Landa presenta libro", "m": "18:00 · Biblioteca Central (San Jerónimo) · Gratis", "d": "Mariasun Landa, nombre grande de la literatura infantil en euskera, presenta \"Un crocodile sous le lit\". Media hora en la Parte Vieja para escuchar a una clásica en persona."},
+  {"n": "Ionesco: \"La cantatrice chauve\"", "m": "19:00 · Biblioteca Central (San Jerónimo) · Gratis", "d": "Tertulia sobre la obra fundacional del teatro del absurdo. Si el lunes te parece absurdo, aquí al menos tiene autor y explicación."},
+  {"n": "Vídeo-fórum: \"El mayordomo inglés\"", "m": "17:30 · Centro Cultural Casares-Tomasene · Gratis", "d": "Película y charla después, dentro del programa +55 de Altza. Plan tranquilo, gratis y con coloquio: cine de barrio como debe ser."}
  ],
  "manana": [
-  {"n": "Tertulia: Han Kang, \"Barazkijalea\"", "m": "17:00 · Centro Cultural Lugaritz · Gratis", "d": "Charla en torno a \"La vegetariana\" de la Nobel surcoreana, en euskera. Novela incómoda y perfecta para discutir en grupo un lunes gris."},
-  {"n": "Mariasun Landa presenta libro", "m": "18:00 · Biblioteca Central (San Jerónimo) · Gratis", "d": "Mariasun Landa, referencia de la literatura infantil en euskera, presenta \"Un crocodile sous le lit\". Buena excusa para escuchar a una autora clásica en distancia corta."},
-  {"n": "Vídeo-fórum: \"El mayordomo inglés\"", "m": "17:30 · Casares-Tomasene · Gratis", "d": "Peli y coloquio después, dentro del ciclo +55, aunque nadie te va a pedir el DNI. Cine de tarde con conversación incluida."},
-  {"n": "Tertulia: Ionesco, \"La cantatrice chauve\"", "m": "19:00 · Biblioteca Central (San Jerónimo) · Gratis", "d": "Ionesco y su teatro del absurdo, en francés y en grupo. Si el lunes ya te parece absurdo, aquí al menos tiene método."}
+  {"n": "Cineclub: \"¡Ay, Carmela!\"", "m": "19:30 · Cines Trueba · 5 €", "d": "Kresala recupera la película de Carlos Saura con Carmen Maura y Andrés Pajares, cómicos atrapados en la Guerra Civil. Un clásico del cine español en pantalla grande por cinco euros."},
+  {"n": "Tasha & Tracie", "m": "20:30 · Dabadaba · 15 / 18 €", "d": "Martes de sala en Dabadaba, que rara vez falla programando. Directo cercano para romper la semana por la mitad."},
+  {"n": "Tony Putaggio en Altxerri", "m": "20:00 · Altxerri Jazz Club · consultar precio", "d": "Jazz en el sótano del Boulevard, entre pinturas y copas. Altxerri es de esos sitios que hacen que un martes cualquiera parezca otra ciudad."},
+  {"n": "Tertulia: \"Ana no\" (Gómez Arcos)", "m": "19:00 · Biblioteca Central (San Jerónimo) · Gratis", "d": "La novela de Agustín Gómez Arcos, escritor almeriense que escribió en francés desde el exilio, a debate. Gratis y con buena excusa para descubrir a un autor injustamente olvidado."}
  ],
  "finde": [
-  {"n": "Le Trio Joubran: \"20 Springs\"", "m": "Vie 18 · 19:30 · Teatro Victoria Eugenia · 25 €", "d": "Los tres hermanos palestinos del oud celebran dos décadas tocando juntos. Música de cuerda que hipnotiza: de lo más especial del mes."},
-  {"n": "Hong Sang-soo: \"El día que ella volvió\"", "m": "Sáb 19 · 19:00 · Tabakalera · 4,50 €", "d": "Nueva película del coreano de las conversaciones largas y el soju en la mesa. Cine de autor en Tabakalera a precio de café con pintxo."},
-  {"n": "Taller en Chillida Leku", "m": "Sáb 19 · 11:00 · Chillida Leku (Hernani) · Gratis", "d": "Taller de creación artística \"Un bucle de sujetos\" entre las esculturas de Chillida. Mañana de sábado al aire libre y sin pagar un euro."},
-  {"n": "Miguel Noguera: \"Ultrashow\"", "m": "Dom 20 · 19:00 · Sala Imanol Larzabal (Lugaritz) · 16 €", "d": "Noguera y su humor de ideas disparatadas improvisadas en el momento. Para cerrar el finde riéndote de cosas que no sabías que eran graciosas."}
+  {"n": "Le Trio Joubran: \"20 Springs\"", "m": "Vie 18 · 19:30 · Teatro Victoria Eugenia · 25 €", "d": "Los tres hermanos Joubran, laudistas palestinos de Nazaret, celebran veinte años juntos. Tres ouds en el Victoria Eugenia: música que se escucha con todo el cuerpo."},
+  {"n": "Taller en Chillida Leku", "m": "Sáb 19 · 11:00 · Chillida Leku (Hernani) · Gratis", "d": "Taller de creación artística \"Un bucle de sujetos\" entre las esculturas de Chillida. Mañana de sábado al aire libre, con manos a la obra y sin pagar."},
+  {"n": "Hong Sang-soo: \"El día que ella volvió\"", "m": "Sáb 19 · 19:00 · Tabakalera · 4,50 €", "d": "Lo nuevo del coreano Hong Sang-soo, rey de las conversaciones que parecen no ir a ninguna parte y acaban yéndose muy lejos. Cine de autor a precio de caña en Tabakalera."},
+  {"n": "Miguel Noguera: \"Ultrashow\"", "m": "Dom 20 · 19:00 · Sala Imanol Larzabal (Lugaritz) · 16 €", "d": "Noguera improvisa ideas delirantes con una seriedad casi filosófica, y el público se ríe sin saber muy bien de qué. Humor raro y brillante para cerrar el finde."}
  ]
 }
