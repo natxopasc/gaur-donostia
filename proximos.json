@@ -1,5 +1,5 @@
 {
- "actualizado": "07/12/2026",
+ "actualizado": "14/12/2026",
  "hasta_txt": "el verano de 2027",
  "para_ti": [
   {
@@ -105,52 +105,6 @@
  ],
  "grandes": [
   {
-   "fecha": "2026-12-11",
-   "fin": "",
-   "titulo": "Camela",
-   "lugar": "Bilbao Arena - Miribilla",
-   "ciudad": "Bilbao",
-   "zona": "Bizkaia",
-   "precio": "38 / 45 €",
-   "url": "https://www.enterticket.es/eventos/camela-en-bilbao-707986",
-   "d": "Los reyes del tecno-rumba noventero, de gira por pabellones.",
-   "tag": ""
-  },
-  {
-   "fecha": "2026-12-12",
-   "fin": "",
-   "titulo": "Fangoria",
-   "lugar": "Navarra Arena",
-   "ciudad": "Pamplona/Iruña",
-   "zona": "Pamplona",
-   "precio": "43 / 48 €",
-   "url": "https://entradasnavarrarena.nicdo.es/selection/event/date?productId=10229841870171&_gl=1*v1xvrp*_ga*MTA4MDEwNTUyNS4xNzY0MTUwNjUy*_ga_V4Q0MW57Y3*czE3ODExNzE3NjMkbzUkZzEkdDE3ODExNzE3NjQkajU5JGwwJGgxMTUz",
-   "d": ""
-  },
-  {
-   "fecha": "2026-12-12",
-   "fin": "",
-   "titulo": "Sergio Dalma",
-   "lugar": "Bilbao Arena - Miribilla",
-   "ciudad": "Bilbao",
-   "zona": "Bizkaia",
-   "precio": "50 / 72 €",
-   "url": "https://tickets.oneboxtds.com/girasergiodalma/select/2641082?viewCode=Contenedor_base",
-   "d": ""
-  },
-  {
-   "fecha": "2026-12-13",
-   "fin": "",
-   "titulo": "Macy Gray: «The Trouble With The Truth Tour»",
-   "lugar": "Teatro Victoria Eugenia",
-   "ciudad": "Donostia / San Sebastián",
-   "zona": "Gipuzkoa",
-   "precio": "",
-   "url": "https://www.victoriaeugenia.eus/es/agenda-entradas/3-macy-gray?ide=42276",
-   "d": "La cantante estadounidense presenta su nuevo álbum en el Victoria Eugenia.",
-   "tag": ""
-  },
-  {
    "fecha": "2026-12-16",
    "fin": "",
    "titulo": "Collegium Vocale Gent: Oratorio de Navidad de Bach",
@@ -182,6 +136,17 @@
    "precio": "36 / 40 €",
    "url": "https://feverup.com/m/274925",
    "d": ""
+  },
+  {
+   "fecha": "2026-12-27",
+   "fin": "",
+   "titulo": "La Oreja de Van Gogh con Amaia Montero",
+   "lugar": "Bizkaia Arena - BEC",
+   "ciudad": "Barakaldo",
+   "zona": "Bizkaia",
+   "precio": "50 / 72 €",
+   "url": "https://orain.eus/es/cultura/musica/2026/12/03/retrasan-el-concierto-la-oreja-van-gogh-este-sabado-en-el-bec-tras-el-ingreso-hospitalario-amaia-montero-neumonia/",
+   "d": "Nueva fecha del concierto aplazado a principios de diciembre: el grupo donostiarra, de nuevo con Amaia Montero."
   },
   {
    "fecha": "2027-01-09",
@@ -296,6 +261,17 @@
    "tag": "festival"
   },
   {
+   "fecha": "2027-04-17",
+   "fin": "",
+   "titulo": "Exkixu: concierto de regreso",
+   "lugar": "Bilbao Arena - Miribilla",
+   "ciudad": "Bilbao",
+   "zona": "Bizkaia",
+   "precio": "42 €",
+   "url": "https://orain.eus/es/cultura/musica/2026/10/22/vuelve-el-grupo-exkixu/",
+   "d": "Vuelta a los escenarios del grupo, en pabellón."
+  },
+  {
    "fecha": "2027-04-23",
    "fin": "",
    "titulo": "Dani Martín",
@@ -386,6 +362,28 @@
    "tag": "festival"
   },
   {
+   "fecha": "2027-05-22",
+   "fin": "",
+   "titulo": "Jorge Drexler: «Taracá»",
+   "lugar": "Kursaal",
+   "ciudad": "Donostia / San Sebastián",
+   "zona": "Gipuzkoa",
+   "precio": "42,50 / 50 €",
+   "url": "https://www.kursaal.eus/es/agenda/jorge-drexler-2/",
+   "d": "El uruguayo presenta en directo «Taracá», su disco de 2026."
+  },
+  {
+   "fecha": "2027-05-22",
+   "fin": "",
+   "titulo": "Pablo Alborán",
+   "lugar": "Navarra Arena",
+   "ciudad": "Pamplona/Iruña",
+   "zona": "Pamplona",
+   "precio": "66 €",
+   "url": "https://www.laganzua.net/conciertos/pablo-alboran-pamplona-1019327",
+   "d": ""
+  },
+  {
    "fecha": "2027-05-29",
    "fin": "",
    "titulo": "David Bisbal: «Tour Eternos»",
@@ -435,8 +433,8 @@
    "fecha": "2027-06-18",
    "fin": "",
    "titulo": "Camilo",
-   "lugar": "Pamplona",
-   "ciudad": "Pamplona / Iruña",
+   "lugar": "Navarra Arena",
+   "ciudad": "Pamplona/Iruña",
    "zona": "Pamplona",
    "precio": "",
    "url": "https://www.laganzua.net/conciertos/camilo-pamplona-1017947",
@@ -451,7 +449,7 @@
    "ciudad": "Bilbao",
    "zona": "Bizkaia",
    "precio": "",
-   "url": "https://www.dodmagazine.es/bilbao-bbk-live-2027-nuevas-confirmaciones/",
+   "url": "https://www.laganzua.net/noticias/32940-bilbao-bbk-live-2027-suma-al-cartel-a-vetusta-morla-lykke-li-y-of-monsters-and-men",
    "d": "The xx, Teddy Swims, Pixies, The War on Drugs, alt-J, Lykke Li, Of Monsters and Men, Vetusta Morla, Jack Johnson, Bonobo, Two Door Cinema Club…",
    "tag": "festival"
   },
@@ -482,8 +480,8 @@
    "fecha": "2027-08-19",
    "fin": "",
    "titulo": "Bryan Adams",
-   "lugar": "Pamplona",
-   "ciudad": "Pamplona / Iruña",
+   "lugar": "Navarra Arena",
+   "ciudad": "Pamplona/Iruña",
    "zona": "Pamplona",
    "precio": "",
    "url": "https://www.laganzua.net/conciertos/bryan-adams-pamplona-1017546",

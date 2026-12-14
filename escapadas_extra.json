@@ -1,49 +1,5 @@
 [
  {
-  "fecha": "2026-12-10",
-  "fin": "",
-  "hora": "20:30",
-  "titulo": "D'Jal: «En pleine conscience»",
-  "tipo": "Teatro",
-  "lugar": "Gare du Midi",
-  "ciudad": "Biarritz",
-  "precio": "33 / 38 €",
-  "url": "https://www.box.fr/download/100/prog%20CE%20BIARRITZ%202627.pdf"
- },
- {
-  "fecha": "2026-12-11",
-  "fin": "",
-  "hora": "21:00",
-  "titulo": "«Moscato passe à table»",
-  "tipo": "Teatro",
-  "lugar": "Gare du Midi",
-  "ciudad": "Biarritz",
-  "precio": "",
-  "url": "https://www.jds.fr/bayonne/biarritz/salle-de-concert-spectacle/gare-du-midi-16509_L"
- },
- {
-  "fecha": "2026-12-12",
-  "fin": "",
-  "hora": "",
-  "titulo": "Véronique Sanson: «J'ai eu envie de vous revoir» (agotado)",
-  "tipo": "Música",
-  "lugar": "Salle Lauga (Baiona)",
-  "ciudad": "Biarritz",
-  "precio": "",
-  "url": "https://www.guide-du-paysbasque.com/fr/agenda/concerts/bayonne-52/concert-veronique-sanson-j-ai-eu-envie-de-vous-revoir-complet-135472.html"
- },
- {
-  "fecha": "2026-12-13",
-  "fin": "",
-  "hora": "",
-  "titulo": "Ensemble Orchestral de Biarritz: «Il était une fois… Ennio Morricone»",
-  "tipo": "Música",
-  "lugar": "Gare du Midi",
-  "ciudad": "Biarritz",
-  "precio": "",
-  "url": "https://unidivers.fr/event/ensemble-orchestral-de-biarritz-concert-il-etait-une-fois-ennio-morricone-biarritz-pyrenees-atlantiques-2026-12-13/"
- },
- {
   "fecha": "2026-12-14",
   "fin": "",
   "hora": "20:00",
@@ -174,6 +130,17 @@
   "ciudad": "Biarritz",
   "precio": "",
   "url": "https://www.jds.fr/bayonne/biarritz/salle-de-concert-spectacle/gare-du-midi-16509_L"
+ },
+ {
+  "fecha": "2027-01-14",
+  "fin": "",
+  "hora": "",
+  "titulo": "«Marius»",
+  "tipo": "Teatro",
+  "lugar": "Gare du Midi",
+  "ciudad": "Biarritz",
+  "precio": "",
+  "url": "https://www.jds.fr/bayonne/spectacles/marius-1753684_A"
  },
  {
   "fecha": "2027-01-15",
