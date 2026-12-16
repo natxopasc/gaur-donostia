@@ -1,20 +1,20 @@
 {
  "hoy": [
-  {"n": "¡Ay, Carmela! en el Trueba", "m": "19:30 · Cines Trueba · 5 €", "d": "El cineclub Kresala recupera el clásico de Carlos Saura sobre dos cómicos atrapados en plena Guerra Civil. Pantalla grande, cinco euros y un martes que deja de parecer martes."},
-  {"n": "Tasha & Tracie", "m": "20:30 · Dabadaba · 15 / 18 €", "d": "Concierto de martes en el Dabadaba, la sala de Egia donde suelen sonar propuestas frescas antes de que lleguen a los grandes recintos. Plan de entre semana con espíritu de sábado."},
-  {"n": "Tony Putaggio en Altxerri", "m": "20:00 · Altxerri Jazz Club", "d": "El club de jazz del Boulevard sigue con sus directos diarios, esta vez con Tony Putaggio. Copa, sótano con historia y música en vivo a dos pasos de la Parte Vieja."},
-  {"n": "Tertulia: «Ana no»", "m": "19:00 · Biblioteca Central (San Jerónimo) · Gratis", "d": "Charla abierta sobre la novela de Agustín Gómez Arcos, la del viaje a pie de una anciana a través de España. Gratis y con libro de por medio: el plan barato y con cabeza del día."}
+  {"n": "Bach con Collegium Vocale Gent", "m": "19:30 · Kursaal · 11 / 66 €", "d": "El coro de Gante, referencia mundial en música barroca, trae el Oratorio de Navidad de Bach al Kursaal. Si este año solo vas a un concierto navideño, que sea este, y hay entradas desde 11 €."},
+  {"n": "\"Maspalomas\" gratis en Egia", "m": "19:00 · Centro Cultural Egia · Gratis", "d": "Proyección gratuita de \"Maspalomas\", la película de Aitor Arregi y Jose Mari Goenaga que pasó por el Zinemaldia. Cine vasco reciente sin pagar un euro, a dos pasos de Tabakalera."},
+  {"n": "Joao Barreto Trio", "m": "20:00 · Altxerri Jazz Club", "d": "Miércoles de trío en el Altxerri, el sótano de jazz de la Parte Vieja donde la música se escucha a un metro del contrabajo. Plan corto, íntimo y sin necesidad de reservar con semanas."},
+  {"n": "Bradbury en tertulia", "m": "12:00 · Centro Cultural Okendo · Gratis", "d": "Tertulia literaria sobre \"El hombre ilustrado\", los relatos de ciencia ficción de Ray Bradbury tatuados en la piel de un vagabundo. Gratis y a mediodía: la excusa perfecta para hablar de marcianos antes de comer."}
  ],
  "manana": [
-  {"n": "Collegium Vocale Gent: Oratorio de Navidad", "m": "19:30 · Kursaal · 11 / 66 €", "d": "El conjunto belga, referencia mundial en Bach, trae el Oratorio de Navidad al Kursaal. Si este año solo vas a un concierto navideño, que sea este; hay entradas desde 11 €."},
-  {"n": "Buddy, Buddy en Tabakalera", "m": "19:00 · Tabakalera · 4,50 €", "d": "La última película de Billy Wilder, con Jack Lemmon y Walter Matthau como pareja imposible. Comedia negra de maestros por menos de lo que cuesta un pintxo y caña."},
-  {"n": "Maspalomas, gratis en Egia", "m": "19:00 · Centro Cultural Egia · Gratis", "d": "Sesión de cine gratuita en el centro cultural del barrio. Buen plan para un miércoles de diciembre sin gastar un euro."},
-  {"n": "Joao Barreto Trio", "m": "20:00 · Altxerri Jazz Club", "d": "Trío en directo en el sótano jazzero del Boulevard. Para cerrar el día con música en vivo y sin grandes planes previos."}
+  {"n": "NODE · Kutxa Kluba cumple 10", "m": "19:00 · Kutxa Fundazioa Kluba · Gratis (reserva)", "d": "La sala de Kutxa celebra su décimo aniversario con una pieza de danza, gratis con reserva. Abre una semana de fiesta que sigue el viernes y el sábado con conciertos."},
+  {"n": "\"L'aventura\", de Sophie Letourneur", "m": "19:00 · Tabakalera · 4,50 €", "d": "Comedia francesa de autor en la sala de cine de Tabakalera, de esas que no llegan a la cartelera comercial. Cuatro euros y medio por salir del circuito de siempre."},
+  {"n": "Uxue Alberdi y Miren Amuriza, en bertsos", "m": "18:00 · Emakumeon etxea (Usurbil)", "d": "Presentación del libro \"Zerua hemen\" en verso improvisado, con dos de las voces más afiladas del bertsolarismo actual. Escaparse a Usurbil un jueves por esto tiene todo el sentido."},
+  {"n": "Zorionak Iñigo 62", "m": "19:30 · CBA (Irun) · 10,25 €", "d": "Noche de homenaje con Les Testarudes, Sotamano e Iñigoren Diszipuloak en el CBA de Irun. Tres bandas por diez euros: cuentas que salen."}
  ],
  "finde": [
-  {"n": "Le Trio Joubran: 20 Springs", "m": "Vie 18 · 19:30 · Teatro Victoria Eugenia · 25 €", "d": "Los tres hermanos palestinos del oud celebran dos décadas juntos en el Victoria Eugenia. Virtuosismo, emoción y un sonido que no se escucha todos los días por aquí."},
-  {"n": "Hong Sang-soo: El día que ella volvió", "m": "Sáb 19 · 19:00 · Tabakalera · 4,50 €", "d": "Cine del coreano más prolífico y conversador del circuito de autor, en la sala de Tabakalera. Diálogos, soju y pequeñas incomodidades por 4,50 €."},
-  {"n": "Kutxa Kluba 10 años: LaMia Mari + Manci", "m": "Sáb 19 · 22:00 · Kutxa Fundazioa Kluba · 5 €", "d": "La sala de Tabakalera celebra su décimo aniversario con un fin de semana de directos, y esta es la sesión nocturna y barata. Cinco euros para seguir el sábado con música en vivo."},
-  {"n": "Miguel Noguera: Ultrashow", "m": "Dom 20 · 19:00 · Sala Imanol Larzabal (Lugaritz) · 16 €", "d": "El humorista de las ideas absurdas improvisa su Ultrashow, que nunca es igual dos veces. Domingo por la tarde para reírse de cosas que no sabías que eran graciosas."}
+  {"n": "Le Trio Joubran", "m": "Vie 18 · 19:30 · Teatro Victoria Eugenia · 25 €", "d": "Los tres hermanos palestinos del oud celebran veinte años juntos con \"20 Springs\". Tres laúdes entrelazados en el Victoria Eugenia: de lo más bonito del mes."},
+  {"n": "Hong Sang-soo: \"El día que ella volvió\"", "m": "Sáb 19 · 19:00 · Tabakalera · 4,50 €", "d": "El coreano más prolífico del cine de autor vuelve con otra de sus conversaciones aparentemente sencillas que acaban doliendo. Sábado tarde de cine de verdad por 4,50 €."},
+  {"n": "Txistularis en la Plaza de la Constitución", "m": "Dom 20 · 12:15 · Plaza de la Constitución · Gratis", "d": "La banda municipal de txistularis toca en la plaza de la Parte Vieja en pleno ambiente navideño. Gratis, al aire libre y con el vermú a tiro de piedra."},
+  {"n": "Miguel Noguera: \"Ultrashow\"", "m": "Dom 20 · 19:00 · Sala Imanol Larzabal (Lugaritz) · 16 €", "d": "El humorista de las ideas delirantes improvisa su Ultrashow en Lugaritz. Nadie sabe qué va a pasar, tampoco él, y ahí está la gracia."}
  ]
 }
