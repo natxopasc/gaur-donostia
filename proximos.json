@@ -1,5 +1,5 @@
 {
- "actualizado": "14/12/2026",
+ "actualizado": "26/12/2026",
  "hasta_txt": "el verano de 2027",
  "para_ti": [
   {
@@ -12,6 +12,17 @@
    "precio": "32 €",
    "url": "https://sarrerak.bbk.eus/es/espectaculo/albert-pla-(sirimiri)/albertpla050227?_gl=1*1e4as8r*_ga*OTA4ODYxMjkwLjE3ODc2NTQ1MTY.*_ga_N43YD5E9BX*czE3OTQ5ODkwMDEkbzExJGcxJHQxNzk0OTg5MDE0JGo0NyRsMCRoMA..",
    "d": "Albert Pla en directo, dentro del ciclo Sirimiri de la Sala BBK."
+  },
+  {
+   "fecha": "2027-02-12",
+   "fin": "",
+   "titulo": "Deniz Tek",
+   "lugar": "Crazy Horse",
+   "ciudad": "Bilbao",
+   "zona": "Bizkaia",
+   "precio": "16 / 20 €",
+   "url": "https://mutick.com/e/entradas-deniz-tek-en-bilbao",
+   "d": "Cofundador, guitarrista y compositor de Radio Birdman, con una larga carrera en solitario; concierto en sala."
   },
   {
    "fecha": "2027-02-13",
@@ -104,28 +115,6 @@
   }
  ],
  "grandes": [
-  {
-   "fecha": "2026-12-16",
-   "fin": "",
-   "titulo": "Collegium Vocale Gent: Oratorio de Navidad de Bach",
-   "lugar": "Kursaal",
-   "ciudad": "Donostia / San Sebastián",
-   "zona": "Gipuzkoa",
-   "precio": "11 / 66 €",
-   "url": "https://shop.kursaal.eus/selection/event/date?productId=10229511218406&lang=eu",
-   "d": "El Oratorio de Navidad de Bach con uno de los grandes conjuntos barrocos de Europa."
-  },
-  {
-   "fecha": "2026-12-18",
-   "fin": "2026-12-19",
-   "titulo": "Fito y Fitipaldis",
-   "lugar": "Auditorio Baluarte",
-   "ciudad": "Pamplona/Iruña",
-   "zona": "Pamplona",
-   "precio": "78€ - 95€",
-   "url": "https://entradasbaluarte.nicdo.es/selection/event/date?productId=10229850658498&_gl=1*1wybbd4*_ga*ODkyOTM2MzUwLjE3NTU2NzQ4OTA.*_ga_J1V9K0RJ5W*czE3ODMwNzY0MjQkbzE3JGcxJHQxNzgzMDc2NjA3JGo1MiRsMCRoMA..",
-   "d": ""
-  },
   {
    "fecha": "2026-12-26",
    "fin": "",
@@ -236,6 +225,17 @@
    "precio": "38€",
    "url": "https://shop.kursaal.eus/selection/event/date?productId=10229944449413%20&lang=es",
    "d": ""
+  },
+  {
+   "fecha": "2027-03-19",
+   "fin": "",
+   "titulo": "Gilberto Santa Rosa",
+   "lugar": "Bilbao Arena - Miribilla",
+   "ciudad": "Bilbao",
+   "zona": "Bizkaia",
+   "precio": "",
+   "url": "https://www.laganzua.net/conciertos/gilberto-santa-rosa-bilbao-1019424",
+   "d": "El «caballero de la salsa» puertorriqueño, en Miribilla."
   },
   {
    "fecha": "2027-04-10",
@@ -440,6 +440,29 @@
    "url": "https://www.laganzua.net/conciertos/camilo-pamplona-1017947",
    "d": "",
    "tag": ""
+  },
+  {
+   "fecha": "2027-06-19",
+   "fin": "",
+   "titulo": "Los Tigres del Norte",
+   "lugar": "Navarra Arena",
+   "ciudad": "Pamplona/Iruña",
+   "zona": "Pamplona",
+   "precio": "A la venta el 23 de diciembre",
+   "url": "https://navarrarena.com/es/agenda/2027-06-19/los-tigres-del-norte",
+   "d": "Los reyes de la música norteña mexicana, de gira por España."
+  },
+  {
+   "fecha": "2027-07-02",
+   "fin": "2027-07-03",
+   "titulo": "BBK Legends: Tom Morello, Skindred, Nova Twins",
+   "lugar": "Bilbao Arena y Parque de Miribilla",
+   "ciudad": "Bilbao",
+   "zona": "Bizkaia",
+   "precio": "",
+   "url": "https://www.laganzua.net/noticias/33031-bbk-legends-bilbao-2027-tom-morello-estrella-del-cartel-con-entradas-ya-a-la-venta",
+   "d": "Festival con jornadas gratuitas al aire libre en el parque de Miribilla y una de pago en el Bilbao Arena; más nombres por anunciar.",
+   "tag": "festival"
   },
   {
    "fecha": "2027-07-08",

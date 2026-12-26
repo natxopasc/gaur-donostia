@@ -1,60 +1,5 @@
 [
  {
-  "fecha": "2026-12-14",
-  "fin": "",
-  "hora": "20:00",
-  "titulo": "Soweto Gospel Choir: «Pou Zot!»",
-  "tipo": "Música",
-  "lugar": "Gare du Midi",
-  "ciudad": "Biarritz",
-  "precio": "",
-  "url": "https://www.jds.fr/bayonne/concerts/entractes-organisations-saison-2026-2027-1585989_A"
- },
- {
-  "fecha": "2026-12-15",
-  "fin": "",
-  "hora": "",
-  "titulo": "«El cascanueces»",
-  "tipo": "Danza",
-  "lugar": "Gare du Midi",
-  "ciudad": "Biarritz",
-  "precio": "",
-  "url": "https://www.jds.fr/bayonne/concerts/entractes-organisations-saison-2026-2027-1585989_A"
- },
- {
-  "fecha": "2026-12-16",
-  "fin": "",
-  "hora": "20:30",
-  "titulo": "Michel Cymès: «Secret(s) médical»",
-  "tipo": "Teatro",
-  "lugar": "Gare du Midi",
-  "ciudad": "Biarritz",
-  "precio": "",
-  "url": "https://www.jds.fr/bayonne/biarritz/salle-de-concert-spectacle/gare-du-midi-16509_L"
- },
- {
-  "fecha": "2026-12-17",
-  "fin": "",
-  "hora": "20:00",
-  "titulo": "Muriel Robin: «Infiniment Robin» (agotado)",
-  "tipo": "Teatro",
-  "lugar": "Gare du Midi",
-  "ciudad": "Biarritz",
-  "precio": "",
-  "url": "https://www.jds.fr/bayonne/biarritz/salle-de-concert-spectacle/gare-du-midi-16509_L"
- },
- {
-  "fecha": "2026-12-19",
-  "fin": "",
-  "hora": "20:30",
-  "titulo": "«Le Bourgeois gentilhomme» con Jean-Paul Rouve",
-  "tipo": "Teatro",
-  "lugar": "Gare du Midi",
-  "ciudad": "Biarritz",
-  "precio": "39,50 / 65 €",
-  "url": "https://www.jds.fr/bayonne/spectacles/theatre/le-bourgeois-gentilhomme-avec-jean-paul-rouve-1585210_A"
- },
- {
   "fecha": "2026-12-26",
   "fin": "2026-12-28",
   "hora": "",
@@ -163,5 +108,38 @@
   "ciudad": "Biarritz",
   "precio": "39,50 / 65 €",
   "url": "https://www.jds.fr/bayonne/spectacles/danse/le-lac-des-cygnes-sofia-city-ballet-1585197_A"
+ },
+ {
+  "fecha": "2027-01-19",
+  "fin": "",
+  "hora": "20:00",
+  "titulo": "«Formidable! Aznavour» (Jules Grison)",
+  "tipo": "Música",
+  "lugar": "Gare du Midi",
+  "ciudad": "Biarritz",
+  "precio": "42,50 / 52,50 €",
+  "url": "https://www.jds.fr/bayonne/concerts/chanson-francaise/formidable-aznavour-1322863_A"
+ },
+ {
+  "fecha": "2027-02-02",
+  "fin": "",
+  "hora": "20:30",
+  "titulo": "David Castello-Lopes: «Délicieux»",
+  "tipo": "Teatro",
+  "lugar": "Gare du Midi",
+  "ciudad": "Biarritz",
+  "precio": "35 / 40 €",
+  "url": "https://unidivers.fr/event/david-castello-lopez-delicieux-biarritz-pyrenees-atlantiques-2027-02-02/"
+ },
+ {
+  "fecha": "2027-02-04",
+  "fin": "",
+  "hora": "",
+  "titulo": "«Article 353 du code pénal»",
+  "tipo": "Teatro",
+  "lugar": "Gare du Midi",
+  "ciudad": "Biarritz",
+  "precio": "",
+  "url": "https://www.jds.fr/bayonne/spectacles/article-353-du-code-penal-1753516_A"
  }
 ]
