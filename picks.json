@@ -1,20 +1,68 @@
 {
  "hoy": [
-  {"n": "NODE · Kutxa Kluba cumple 10", "m": "19:00 · Kutxa Fundazioa Kluba · Gratis (reserva)", "d": "La sala de Kutxa arranca la semana de su décimo aniversario con una pieza de danza, y sin pagar un euro. Reserva antes y te plantas en Tabakalera con la tarde resuelta."},
-  {"n": "\"L'aventura\", de Sophie Letourneur", "m": "19:00 · Tabakalera · 4,50 €", "d": "Cine de autora francesa en la sala de Tabakalera, el tipo de película que no vas a pillar en el multicine. A 4,50 €, el plan de jueves más barato con cierta ambición."},
-  {"n": "Uxue Alberdi y Miren Amuriza, en verso", "m": "18:00 · Emakumeon Etxea (Usurbil)", "d": "Dos de las voces imprescindibles del bertsolarismo actual presentan el libro \"Zerua hemen\" cantándolo en bertsos. Una presentación de libro que, por una vez, no te va a dar sueño."},
-  {"n": "OYE! trio en el Altxerri", "m": "20:00 · Altxerri Jazz Club", "d": "Jueves de trío en el sótano de jazz de la Parte Vieja, con la música a un metro de la barra. Plan corto, íntimo y perfecto para rematar la tarde."}
+  {
+   "n": "Orfeón Donostiarra en Altza",
+   "m": "19:30 · San Martzial eliza (Altza) · Gratis",
+   "d": "El coro de la ciudad por excelencia se va de barrio en plena Navidad y canta en la iglesia de San Martzial. Gratis y a dos pasos del centro: llega con tiempo, que estas citas se llenan."
+  },
+  {
+   "n": "Gospel: Blue Velvet Gospel Singers",
+   "m": "19:00 · Centro Cultural Erribera (Astigarraga) · 4 / 8 €",
+   "d": "El ciclo de gospel de Astigarraga sigue con voces a pleno pulmón para el día después de Navidad. Por 4-8 € es de los planes con más calor por euro de toda la agenda."
+  },
+  {
+   "n": "GAILU en Le Bukowski",
+   "m": "19:00 · Le Bukowski Musika Kluba · 10 €",
+   "d": "Concierto de club en Le Bukowski, el bar de Egia donde se cuece la escena local, a una hora que deja cena después. Diez euros y cerca del escenario: la alternativa al concierto de butaca."
+  },
+  {
+   "n": "Taller de danza en familia (Kameleoiak gara!)",
+   "m": "11:00 · Kutxa Fundazioa Artegunea · Gratis (inscripción)",
+   "d": "El festival navideño Kameleoiak gara! abre la mañana con un taller para moverse en familia, niños y adultos a la vez. Gratis con inscripción: el mejor antídoto contra la resaca de turrón."
+  }
  ],
  "manana": [
-  {"n": "Le Trio Joubran", "m": "19:30 · Teatro Victoria Eugenia · 25 €", "d": "Los tres hermanos palestinos del oud presentan \"20 Springs\", dos décadas de cuerdas entrelazadas. En el Victoria Eugenia, el concierto con más alma del viernes."},
-  {"n": "Ignatius Farray en Anoeta", "m": "20:00 · Estadio Anoeta, Espacio Keler · 26 €", "d": "El rey del humor incómodo y a gritos, dentro del ciclo de comedia de la Real. Ver stand-up en un estadio de fútbol ya es medio chiste."},
-  {"n": "\"Loca evasión\", Spielberg antes del tiburón", "m": "19:00 · Tabakalera · 4,50 €", "d": "\"The Sugarland Express\" (1974), el primer largo de Spielberg para cine, persecución policial incluida. Un clásico en pantalla grande por menos que un pintxo y un zurito."},
-  {"n": "Putas Amak + maKeda", "m": "21:00 · Le Bukowski · Gratis", "d": "Doble concierto dentro de Feministaldia en el club de Egia que nunca falla para cerrar la noche. Gratis, así que no hay excusa."}
+  {
+   "n": "\"El apartamento\", sesión navideña",
+   "m": "18:30 · Polborina (Hondarribia) · Gratis (con invitación)",
+   "d": "La comedia de Billy Wilder, ambientada justo en estas fechas, en una sesión especial para adultos. Un clásico en pantalla grande y gratis: pide la invitación y escápate a Hondarribia."
+  },
+  {
+   "n": "\"BLU BLU\" (Kameleoiak gara!)",
+   "m": "17:00 · Tabakalera · 4 €",
+   "d": "Danza para público familiar dentro del festival navideño de Tabakalera. A 4 € la entrada, plan de domingo por la tarde que no rompe nada."
+  },
+  {
+   "n": "Hodeiertz Abesbatza al aire libre",
+   "m": "12:30 · Ramon Labayen plaza · Gratis",
+   "d": "Coro navideño en la calle a la hora del vermut, dentro del programa de Navidad de la ciudad. Gratis y sin reservar: pasas, escuchas y sigues."
+  },
+  {
+   "n": "Visita: Alejandro Cartagena, \"Ground Rules\"",
+   "m": "17:30 (EU) + ES · Kutxa Fundazioa Artegunea · Gratis (reserva)",
+   "d": "Visita comentada a la exposición de fotografía de Alejandro Cartagena en Tabakalera. Gratis con reserva, y alguien te cuenta lo que a solas se te escaparía."
+  }
  ],
  "finde": [
-  {"n": "Paul San Martin Quartet", "m": "Vie 18 · 20:00 · Altxerri Jazz Club · 5 €", "d": "Cuarteto de jazz para estrenar el finde en el Altxerri, a precio de caña. Entra, pide algo y deja que el viernes coja ritmo."},
-  {"n": "Bang! Bang! Zinema: Shrek + Regreso al futuro II", "m": "Sáb 19 · 19:30 · Teatro Principal · 12 €", "d": "Sesión doble de ogro verde y DeLorean en el teatro más antiguo de la ciudad. Nostalgia pura, con la cortina roja de por medio."},
-  {"n": "Txistularis en la Constitución", "m": "Dom 20 · 12:15 · Plaza de la Constitución · Gratis", "d": "La banda municipal de txistularis llena de música la plaza de los balcones numerados. Vermú navideño con banda sonora local y gratis."},
-  {"n": "Miguel Noguera: \"Ultrashow\"", "m": "Dom 20 · 19:00 · Sala Imanol Larzabal (Lugaritz) · 16 €", "d": "Noguera y sus ideas delirantes soltadas a toda velocidad: el humor más raro y brillante del panorama. La mejor forma de no pensar en que mañana es lunes."}
+  {
+   "n": "EGO: Concierto de Navidad",
+   "m": "Sáb 2 · 19:30 · Kursaal · 10 / 15 €",
+   "d": "La Euskal Herriko Gazte Orkestra, la joven orquesta de Euskadi, toma el Kursaal para su concierto navideño. Orquesta sinfónica en el auditorio grande a 10-15 €: difícil encontrar mejor precio."
+  },
+  {
+   "n": "\"Totoro auzokidea\" en Hernani",
+   "m": "Sáb 2 · 17:00 · Biteri Kultur Etxea (Hernani) · Gratis",
+   "d": "El cineclub de Hernani proyecta \"Mi vecino Totoro\" de Miyazaki. Gratis, y vale tanto para estrenar a los críos en el Ghibli como para revisitarlo tú."
+  },
+  {
+   "n": "Porrotx, Marimotots, Pupu eta Lore",
+   "m": "Sáb 2 · 12:00 + 17:00 · Teatro Victoria Eugenia · 5 / 12 €",
+   "d": "Porrotx y su pandilla de payasos traen \"Musu bete urte\" al Victoria Eugenia, con dos pases. Clásico de la Navidad infantil en euskera: compra pronto."
+  },
+  {
+   "n": "\"Al otro lado de la puerta\"",
+   "m": "Dom 3 · 17:30 · Teatro Principal · 8 / 12 €",
+   "d": "Teatro de domingo por la tarde en el Antzoki Zaharra, la sala más veterana de la Parte Vieja. Entre 8 y 12 €, buen cierre de las fiestas sin salir del centro."
+  }
  ]
 }
