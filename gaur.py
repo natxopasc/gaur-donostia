@@ -336,11 +336,11 @@ def main():
             "k": "proximos", "tab": "Próximos", "tipo": "proximos",
             "fecha": f"Conciertos y festivales hasta {prox.get('hasta_txt', '')}".strip(),
             "actualizado": prox.get("actualizado", ""),
-            "para_ti": vigentes(prox.get("para_ti", [])),
+            "sugerencias": vigentes(prox.get("sugerencias", [])),
             "grandes": vigentes(prox.get("grandes", [])),
             "picks": [], "eventos": [],
         })
-        print(f"   Próximos: {len(datos[-1]['para_ti'])} para ti, {len(datos[-1]['grandes'])} grandes")
+        print(f"   Próximos: {len(datos[-1]['sugerencias'])} sugerencias, {len(datos[-1]['grandes'])} grandes")
 
     salida = os.path.join(CARPETA, "index.html")
     generar_html(datos, salida)

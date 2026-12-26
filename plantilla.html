@@ -248,12 +248,12 @@ const cuando = e => { const a = fd(e.fecha); let s = `${a.sem} ${a.dia} ${a.mes.
   if (e.fin) { const b = fd(e.fin); s += ` – ${b.sem} ${b.dia} ${b.mes.slice(0,3)}`; } return s; };
 
 function renderProximos(v){
-  const zonas = ["Todo", ...new Set([...v.para_ti, ...v.grandes].map(e => e.zona).filter(Boolean))];
+  const zonas = ["Todo", ...new Set([...v.sugerencias, ...v.grandes].map(e => e.zona).filter(Boolean))];
   if (!zonas.includes(current)) current = "Todo";
   const ok = e => current === "Todo" || e.zona === current;
 
   const title = document.getElementById("picks-title");
-  const pt = v.para_ti.filter(ok);
+  const pt = v.sugerencias.filter(ok);
   title.textContent = "Sugerencias";
   title.style.display = pt.length ? "" : "none";
   document.getElementById("picks").innerHTML = pt.map(p => `
@@ -284,7 +284,7 @@ function renderProximos(v){
     html += e.url ? `<a class="ev" href="${esc(e.url)}" target="_blank" rel="noopener">${inner}</a>` : `<div class="ev">${inner}</div>`;
   }
   document.getElementById("list").innerHTML = html || '<div class="empty">Nada en esta zona.</div>';
-  document.getElementById("count").textContent = v.para_ti.length + v.grandes.length;
+  document.getElementById("count").textContent = v.sugerencias.length + v.grandes.length;
 }
 
 

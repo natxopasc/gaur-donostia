@@ -10,7 +10,7 @@ Este script hace la parte mecánica (la que no necesita criterio):
   4. Guarda candidatos.json.
 
 La parte con criterio la hacen los agentes (ver la tarea semanal):
-identificar artistas, medir la fama, cruzar con tus gustos, verificar
+identificar artistas, medir la fama, elegir las sugerencias, verificar
 contra la fuente y escribir proximos.json, que gaur.py convierte en la
 pestaña «Próximos».
 
