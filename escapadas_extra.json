@@ -141,5 +141,49 @@
   "ciudad": "Biarritz",
   "precio": "",
   "url": "https://www.jds.fr/bayonne/spectacles/article-353-du-code-penal-1753516_A"
+ },
+ {
+  "fecha": "2027-02-06",
+  "fin": "",
+  "hora": "",
+  "titulo": "«Madagascar: una aventura musical»",
+  "tipo": "Teatro",
+  "lugar": "Gare du Midi",
+  "ciudad": "Biarritz",
+  "precio": "39–54 €",
+  "url": "https://unidivers.fr/event/madagascar-une-aventure-musicale-gare-du-midi-biarritz-2027-02-06-2/"
+ },
+ {
+  "fecha": "2027-02-07",
+  "fin": "",
+  "hora": "",
+  "titulo": "«Secrets du Ballet, épisode II»",
+  "tipo": "Danza",
+  "lugar": "Gare du Midi",
+  "ciudad": "Biarritz",
+  "precio": "",
+  "url": "https://www.spectable.com/gare-du-midi/programmation-127995.html"
+ },
+ {
+  "fecha": "2027-02-13",
+  "fin": "",
+  "hora": "20:30",
+  "titulo": "«Un château de cartes» (Gérard Darmon, Isabelle Gélinas)",
+  "tipo": "Teatro",
+  "lugar": "Gare du Midi",
+  "ciudad": "Biarritz",
+  "precio": "39,50–65 €",
+  "url": "https://www.jds.fr/bayonne/spectacles/humour/un-chateau-de-cartes-1585187_A"
+ },
+ {
+  "fecha": "2027-02-14",
+  "fin": "",
+  "hora": "17:00",
+  "titulo": "«Elles pardonnent mais n'oublient jamais»",
+  "tipo": "Teatro",
+  "lugar": "Gare du Midi",
+  "ciudad": "Biarritz",
+  "precio": "31,90 €",
+  "url": "https://www.jds.fr/bayonne/spectacles/humour/elles-pardonnent-mais-n-oublient-jamais-tournee-1261697_A"
  }
 ]

@@ -1,5 +1,5 @@
 {
- "actualizado": "26/12/2026",
+ "actualizado": "28/12/2026",
  "hasta_txt": "el verano de 2027",
  "sugerencias": [
   {
@@ -116,28 +116,6 @@
  ],
  "grandes": [
   {
-   "fecha": "2026-12-26",
-   "fin": "",
-   "titulo": "Carolina Durante",
-   "lugar": "Bizkaia Arena - BEC",
-   "ciudad": "Barakaldo",
-   "zona": "Bizkaia",
-   "precio": "36 / 40 €",
-   "url": "https://feverup.com/m/274925",
-   "d": ""
-  },
-  {
-   "fecha": "2026-12-27",
-   "fin": "",
-   "titulo": "La Oreja de Van Gogh con Amaia Montero",
-   "lugar": "Bizkaia Arena - BEC",
-   "ciudad": "Barakaldo",
-   "zona": "Bizkaia",
-   "precio": "50 / 72 €",
-   "url": "https://orain.eus/es/cultura/musica/2026/12/03/retrasan-el-concierto-la-oreja-van-gogh-este-sabado-en-el-bec-tras-el-ingreso-hospitalario-amaia-montero-neumonia/",
-   "d": "Nueva fecha del concierto aplazado a principios de diciembre: el grupo donostiarra, de nuevo con Amaia Montero."
-  },
-  {
    "fecha": "2027-01-09",
    "fin": "2027-01-10",
    "titulo": "Pantxoa eta Peio: últimos conciertos",
@@ -203,6 +181,17 @@
    "precio": "Próximamente",
    "url": "https://tickets.noiseontour.com/web/?menu=1162&pagina=entradas&item=63215&siteID=noiseontour",
    "d": ""
+  },
+  {
+   "fecha": "2027-02-22",
+   "fin": "",
+   "titulo": "Sir Willard White y Brodsky Quartet",
+   "lugar": "Teatro Gayarre",
+   "ciudad": "Pamplona/Iruña",
+   "zona": "Pamplona",
+   "precio": "12,5 / 25 €",
+   "url": "https://es.patronbase.com/_Gayarre/Seasons/View?season_id=GG",
+   "d": "El bajo jamaicano, figura de la ópera durante cuatro décadas, junto al cuarteto de cuerda británico."
   },
   {
    "fecha": "2027-02-27",
@@ -281,6 +270,17 @@
    "precio": "50 / 70 €",
    "url": "https://entradasnavarrarena.nicdo.es/selection/event/date?productId=10230375747587&_gl=1*199oaye*_ga*MjA3MzU2NDE4MS4xNzk0MjkzNDQ0*_ga_V4Q0MW57Y3*czE3OTQzMDk0ODAkbzIkZzEkdDE3OTQzMDk0ODAkajYwJGwwJGg5NzM",
    "d": ""
+  },
+  {
+   "fecha": "2027-04-23",
+   "fin": "2027-04-24",
+   "titulo": "Doctor Deseo: 40 aniversario",
+   "lugar": "Bilbao Arena - Miribilla",
+   "ciudad": "Bilbao",
+   "zona": "Bizkaia",
+   "precio": "32 / 54 € (24 de abril agotado)",
+   "url": "https://sarrerak.doctordeseo.com/doctordeseo/events/56080?hl=es-ES",
+   "d": "Dos noches en Miribilla para celebrar los 40 años del grupo bilbaíno."
   },
   {
    "fecha": "2027-04-30",
