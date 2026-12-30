@@ -1,20 +1,20 @@
 {
- "hoy": [
-  {"n": "Alabama Gospel Choir: \"Oh happy day!\"", "m": "20:00 · Kursaal · 49 €", "d": "Coro gospel en el Kursaal en plena semana entre fiestas: palmas, voces grandes y el \"Oh happy day\" asegurado. Caro, sí, pero es el plan con más energía del martes."},
-  {"n": "\"Só\"", "m": "17:30 · Gazteszena · 5 €", "d": "Teatro en Gazteszena a precio de café con pintxo. Para una tarde de vacaciones sin plan, 5 € es apostar poco y salir con algo distinto."},
-  {"n": "\"Patatekin\"", "m": "19:00 · Biteri Kultur Etxea (Hernani) · 8,50 €", "d": "Teatro en Biteri, la casa de cultura de Hernani, a un salto en bus de Donostia. Escena pequeña, entrada barata y ambiente de pueblo con programación seria."},
-  {"n": "Cine infantil: \"Zootrópolis\"", "m": "11:00 · Centro Cultural Aiete · Gratis", "d": "Sesión matinal gratis en Aiete con la comedia animada de Disney. Plan salvavidas para quien tenga críos en casa estos días."}
- ],
- "manana": [
-  {"n": "Marimon & Nora DUO", "m": "20:00 · Altxerri Jazz Club · 5 €", "d": "Dúo en el Altxerri, el club de jazz de la Parte Vieja, por 5 €. Sótano, copa y música en directo: la mejor relación calidad-precio del miércoles."},
-  {"n": "Bele", "m": "22:00 · Biteri Kultur Etxea (Hernani) · 8,5 €", "d": "Concierto nocturno en Biteri para cerrar el penúltimo día del año. Entrada barata y horario de verdad para salir."},
-  {"n": "Gala Tchaikovsky, lo mejor del ballet", "m": "20:00 · Kursaal · 57 €", "d": "Antología de números de ballet sobre la música de Tchaikovsky: el formato clásico de estas fechas, con Cascanueces en el aire. Para quien quiera tutú y gran sala antes de Nochevieja."},
-  {"n": "\"Elurretako erregina\"", "m": "11:00 · Centro Cultural Aiete · Gratis", "d": "La reina de las nieves, en euskera y gratis, en la matinal de cine de Aiete. Hielo en pantalla y calefacción en la butaca."}
- ],
- "finde": [
-  {"n": "Porrotx, Marimotots, Pupu eta Lore: \"Musu bete urte\"", "m": "Sáb 2 · 12:00 + 17:00 · Teatro Victoria Eugenia · 5 / 12 €", "d": "Los payasos más queridos de Euskal Herria toman el Victoria Eugenia con dos funciones. Si hay niños en la familia, este es EL plan del sábado."},
-  {"n": "EGO: Concierto de Navidad", "m": "Sáb 2 · 19:30 · Kursaal · 10 / 15 €", "d": "La Euskal Herriko Gazte Orkestra, la joven orquesta de Euskadi, en el Kursaal a precio de cine. Gran sinfónico sin pagar como tal."},
-  {"n": "Visita comentada: \"Alejandro Cartagena. Ground Rules\"", "m": "Dom 3 · 17:30 · Kutxa Fundazioa Artegunea · Gratis (reserva)", "d": "Visita guiada gratuita a la expo del fotógrafo Alejandro Cartagena en Tabakalera. Un domingo de enero pide exactamente esto: calma, fotografía y alguien que te la cuente."},
-  {"n": "Lipe Court", "m": "Dom 3 · 20:00 · Altxerri Jazz Club · 5 €", "d": "Directo de domingo en el Altxerri por 5 €. Buena manera de alargar el primer finde del año sin madrugón a la vista... o casi."}
- ]
+  "hoy": [
+    {"n": "Coros juveniles del Orfeón Donostiarra", "m": "17:30 · Parroquia de San Vicente · 10 €", "d": "La cantera del coro más emblemático de la ciudad, en San Vicente, en plena Parte Vieja. Voces jóvenes, acústica de piedra y espíritu navideño por diez euros."},
+    {"n": "Marimon & Nora DUO", "m": "20:00 · Altxerri Jazz Club · 5 €", "d": "Un dúo en el sótano jazzero de referencia de Donostia, a precio de caña y pintxo. Plan perfecto para una noche de miércoles sin complicaciones."},
+    {"n": "Gala Tchaikovsky, lo mejor del ballet", "m": "20:00 · Kursaal · 57 €", "d": "Un repaso a los grandes momentos del ballet de Tchaikovsky, el compositor que manda en diciembre. No es barato, pero si buscas el plan clásico de fiestas con todo el brillo, es este."},
+    {"n": "Elurretako erregina", "m": "11:00 · Centro Cultural Aiete · Gratis", "d": "Sesión matinal de cine en euskera en Aiete, gratis y pensada para los peques en vacaciones. Mañana resuelta sin gastar un euro."}
+  ],
+  "manana": [
+    {"n": "Kontakidetz Abesbatza", "m": "12:30 · Plaza Ramon Labayen · Gratis", "d": "Coro al aire libre dentro de la programación navideña de la ciudad, en plena mañana de Nochevieja. Gratis y a mano para el último vermú del año."},
+    {"n": "Concierto de Fin de Año de la Filarmónica de Berlín", "m": "17:30 · Centro Cultural Niessen (Errenteria) · 16 €", "d": "La Filarmónica de Berlín en pantalla grande, para despedir el año con una de las mejores orquestas del mundo. Butaca de cine, sonido de primera y todavía tiempo de llegar a las uvas."},
+    {"n": "Bertso saioa: Amaia Agirre", "m": "18:00 - 21:00 · Herriko tabernas (Errenteria) · Gratis", "d": "Bertsos improvisados de bar en bar por Errenteria, la tradición oral vasca en su hábitat natural. Gratis y con el ambiente previo a Nochevieja garantizado."},
+    {"n": "Ipotxak + Arkale + Mogambo Punk Brigade", "m": "01:00 · Sala Mogambo (Pasaia) · 10 €", "d": "Triple cartel de punk en el Trintxerpe más canalla, de madrugada y por diez euros. Para quien prefiere cerrar el año con guitarras en vez de con campanadas."}
+  ],
+  "finde": [
+    {"n": "Porrotx, Marimotots, Pupu eta Lore: Musu bete urte", "m": "Sáb 2 · 12:00 + 17:00 · Teatro Victoria Eugenia · 5 / 12 €", "d": "Los payasos que han criado a varias generaciones de niños vascos, en el Victoria Eugenia y con dos pases. Plan familiar de manual para las vacaciones."},
+    {"n": "EGO: Concierto de Navidad", "m": "Sáb 2 · 19:30 · Kursaal · 10 / 15 €", "d": "La Joven Orquesta de Euskal Herria en el Kursaal, a un precio muy por debajo de lo habitual en esa sala. Talento joven y gran formato sinfónico por quince euros como mucho."},
+    {"n": "URBAN 13: Breaking & Allstyle Battle", "m": "Dom 3 · 16:30 · Dabadaba · Gratis", "d": "Batalla de breaking y estilos libres en Dabadaba, la sala más inquieta de Egia. Energía de domingo por la tarde, gratis y con cero rigidez de patio de butacas."},
+    {"n": "Visita comentada: Alejandro Cartagena. Ground Rules", "m": "Dom 3 · 17:30 · Kutxa Fundazioa Artegunea · Gratis (reserva)", "d": "Visita guiada a la exposición de fotografía de Alejandro Cartagena. Gratis con reserva: una forma tranquila de cerrar el puente con algo que pensar."}
+  ]
 }
